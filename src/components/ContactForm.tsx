@@ -103,12 +103,12 @@ export function ContactForm({
 
   if (status === "success") {
     return (
-      <div className="border border-gold/20 bg-gold/[0.06] p-8 sm:p-10 text-center">
-        <div className="mx-auto inline-flex h-14 w-14 items-center justify-center rounded-full bg-gold/10 text-gold">
+      <div className="border border-[#1A2A4A] bg-[#1A2A4A]/10 p-8 sm:p-10 text-center">
+        <div className="mx-auto inline-flex h-14 w-14 items-center justify-center rounded-full bg-[#1A2A4A] text-white">
           <CheckCircle2 className="h-7 w-7" />
         </div>
-        <h3 className="mt-5 font-display text-3xl text-cream">Enquiry Received</h3>
-        <p className="mt-3 text-[15px] leading-7 text-cream/65 max-w-md mx-auto">
+        <h3 className="mt-5 font-display text-3xl text-[#28251F]">Enquiry Received</h3>
+        <p className="mt-3 text-[15px] leading-7 text-[#777168] max-w-md mx-auto">
           Thank you for contacting Noman Brothers. We have received your message and will
           get back to you as soon as possible.
         </p>
@@ -118,7 +118,7 @@ export function ContactForm({
             setStatus("idle");
             setServerError("");
           }}
-          className="mt-7 inline-flex items-center gap-2 text-sm font-semibold text-gold hover:text-gold-2 transition-colors"
+          className="mt-7 inline-flex items-center gap-2 text-sm font-semibold text-[#1A2A4A] hover:text-[#1A2A4A] transition-colors"
         >
           Send another message
         </button>
@@ -138,7 +138,7 @@ export function ContactForm({
 
       <div className={compact ? "space-y-5" : "grid gap-5 sm:grid-cols-2"}>
         <div>
-          <label htmlFor="name" className="field-label">Full Name <span className="text-gold">*</span></label>
+          <label htmlFor="name" className="field-label">Full Name <span className="text-[#1A2A4A]">*</span></label>
           <input
             id="name"
             name="name"
@@ -153,7 +153,7 @@ export function ContactForm({
           {errors.name && <p className="field-error">{errors.name}</p>}
         </div>
         <div>
-          <label htmlFor="email" className="field-label">Email Address <span className="text-gold">*</span></label>
+          <label htmlFor="email" className="field-label">Email Address <span className="text-[#1A2A4A]">*</span></label>
           <input
             id="email"
             name="email"
@@ -171,7 +171,7 @@ export function ContactForm({
 
       <div className={compact ? "space-y-5" : "grid gap-5 sm:grid-cols-2"}>
         <div>
-          <label htmlFor="phone" className="field-label">Phone Number <span className="text-gold">*</span></label>
+          <label htmlFor="phone" className="field-label">Phone Number <span className="text-[#1A2A4A]">*</span></label>
           <input
             id="phone"
             name="phone"
@@ -186,7 +186,7 @@ export function ContactForm({
           {errors.phone && <p className="field-error">{errors.phone}</p>}
         </div>
         <div>
-          <label htmlFor="service" className="field-label">Service Required <span className="text-gold">*</span></label>
+          <label htmlFor="service" className="field-label">Service Required <span className="text-[#1A2A4A]">*</span></label>
           <select
             id="service"
             name="service"
@@ -195,9 +195,9 @@ export function ContactForm({
             onChange={onChange}
             className={`field-input ${errors.service ? "error" : ""} ${!data.service ? "text-white/35" : ""}`}
           >
-            <option value="" className="bg-[#ffb27d] text-white">Select a service</option>
+            <option value="" className="bg-[#F1EBDD] text-white">Select a service</option>
             {serviceOptions.map((s) => (
-              <option key={s} value={s} className="bg-[#ffb27d] text-white">
+              <option key={s} value={s} className="bg-[#F1EBDD] text-white">
                 {s}
               </option>
             ))}
@@ -207,7 +207,7 @@ export function ContactForm({
       </div>
 
       <div>
-        <label htmlFor="message" className="field-label">Message <span className="text-gold">*</span></label>
+        <label htmlFor="message" className="field-label">Message <span className="text-[#1A2A4A]">*</span></label>
         <textarea
           id="message"
           name="message"
@@ -246,7 +246,7 @@ export function ContactForm({
         )}
       </button>
 
-      <p className="text-xs leading-6 text-cream/35">
+      <p className="text-xs leading-6 text-[#777168]">
         By submitting this form, you agree to be contacted by Noman Brothers regarding your enquiry.
       </p>
     </form>

@@ -1,17 +1,17 @@
 ﻿@import "tailwindcss";
 
 :root {
-  --nb-navy: #ff9e4a;
-  --nb-navy-2: #ffb27d;
-  --nb-ink: #ff9e4a;
-  --nb-gold: #ff9e4a;
-  --nb-gold-2: #ffc08a;
-  --nb-cream: #ffffff;
-  --nb-muted: #ffffff;
-  --nb-veil: rgba(255, 158, 74, 0.78);
-  --nb-veil-strong: rgba(255, 158, 74, 0.86);
-  --background: #ff9e4a;
-  --foreground: #ffffff;
+  --nb-navy: #FAF8F3;
+  --nb-navy-2: #F1EBDD;
+  --nb-ink: #28251F;
+  --nb-gold: #1A2A4A;
+  --nb-gold-2: #1A2A4A;
+  --nb-cream: #28251F;
+  --nb-muted: #777168;
+  --nb-veil: rgba(250, 248, 243, 0.78);
+  --nb-veil-strong: rgba(250, 248, 243, 0.86);
+  --background: #FAF8F3;
+  --foreground: #28251F;
 }
 
 @theme inline {
@@ -40,7 +40,7 @@ body {
 }
 
 ::selection {
-  background: rgba(255, 158, 74, 0.3);
+  background: rgba(250, 248, 243, 0.3);
   color: #fff;
 }
 
@@ -68,11 +68,11 @@ body {
 }
 
 .section-kicker {
-  @apply inline-flex items-center gap-3 text-[10px] sm:text-[11px] font-medium tracking-[0.24em] uppercase text-gold;
+  @apply inline-flex items-center gap-3 text-[10px] sm:text-[11px] font-medium tracking-[0.24em] uppercase text-[#1A2A4A];
 }
 .section-kicker::before {
   content: "";
-  @apply inline-block h-px w-7 bg-gold/60;
+  @apply inline-block h-px w-7 bg-[#1A2A4A];
 }
 
 /* Restrained champagne accent for key phrases. */
@@ -85,32 +85,32 @@ body {
 }
 
 .btn-gold {
-  @apply inline-flex items-center justify-center gap-2 rounded-none bg-gold px-7 py-3.5 text-[13px] font-semibold tracking-[0.03em] text-[#1a0b02] transition-all duration-300;
+  @apply inline-flex items-center justify-center gap-2 rounded-none bg-[#1A2A4A] px-7 py-3.5 text-[13px] font-semibold tracking-[0.03em] text-white transition-all duration-300;
 }
 .btn-gold:hover {
-  @apply bg-gold-2 shadow-[0_8px_20px_rgba(0,0,0,0.22)] -translate-y-0.5;
+  @apply bg-[#1A2A4A] shadow-[0_8px_20px_rgba(0,0,0,0.22)] -translate-y-0.5;
 }
 
 .btn-outline {
-  @apply inline-flex items-center justify-center gap-2 rounded-none border border-white/20 bg-transparent px-7 py-3.5 text-[13px] font-semibold tracking-[0.03em] text-cream transition-all duration-300;
+  @apply inline-flex items-center justify-center gap-2 rounded-none border border-[#E8E1D5] bg-transparent px-7 py-3.5 text-[13px] font-semibold tracking-[0.03em] text-[#28251F] transition-all duration-300;
 }
 .btn-outline:hover {
-  @apply border-gold/50 bg-white/[0.04] text-gold-2 -translate-y-0.5;
+  @apply border-[#1A2A4A] bg-[#FAF8F3] text-[#1A2A4A] -translate-y-0.5;
 }
 
 .card-surface {
-  @apply bg-navy-2/70 border border-white/10 backdrop-blur-sm;
+  @apply bg-navy-2/70 border border-[#E8E1D5] backdrop-blur-sm;
 }
 
 /* form controls */
 .field-label {
-  @apply block text-sm font-medium text-cream/90 mb-2;
+  @apply block text-sm font-medium text-[#777168] mb-2;
 }
 .field-input {
-  @apply w-full rounded-none border border-white/15 bg-white/[0.04] px-4 py-3.5 text-sm text-cream placeholder:text-white/30 outline-none transition-all duration-200;
+  @apply w-full rounded-none border border-[#E8E1D5] bg-[#FAF8F3] px-4 py-3.5 text-sm text-[#28251F] placeholder:text-[#777168] outline-none transition-all duration-200;
 }
 .field-input:focus {
-  @apply border-gold/60 ring-1 ring-gold/20 bg-white/[0.07];
+  @apply border-[#1A2A4A] ring-1 ring-[#1A2A4A] bg-[#FAF8F3];
 }
 .field-input.error {
   @apply border-red-400/70 ring-1 ring-red-400/20;
@@ -121,7 +121,7 @@ body {
 
 /* prose-like article */
 .article-body p {
-  @apply text-cream/75 leading-8 mb-6 text-[17px];
+  @apply text-[#777168] leading-8 mb-6 text-[17px];
 }
 .article-body p:last-child {
   @apply mb-0;

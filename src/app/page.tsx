@@ -12,8 +12,7 @@ import {
   Star,
 } from "lucide-react";
 import { site, whatsappLink } from "@/lib/site";
-import { divisions } from "@/lib/services";
-import { projects } from "@/lib/projects";
+import { sections } from "@/lib/services";
 import { Reveal } from "@/components/Reveal";
 import { WhatsAppButton } from "@/components/WhatsAppFloat";
 
@@ -60,12 +59,10 @@ const trustItems = [
 ];
 
 export default function Home() {
-  const featuredProjects = projects.slice(0, 4);
-
   return (
     <main className="flex-1">
       {/* ==================== HERO ==================== */}
-      <section className="relative min-h-[100svh] overflow-hidden bg-[#ff9e4a] pt-20">
+      <section className="relative min-h-[100svh] overflow-hidden bg-[#FAF8F3] pt-20">
         {/* Background image */}
         <div className="absolute inset-0">
           <Image
@@ -92,7 +89,7 @@ export default function Home() {
             </Reveal>
 
             <Reveal delay={0.1}>
-              <h1 className="mt-6 font-display text-[2.6rem] font-medium leading-[1.06] tracking-[-0.02em] text-cream sm:text-5xl sm:leading-[1.05] lg:text-[4.5rem] lg:leading-[1.04] xl:text-[5rem]">
+              <h1 className="mt-6 font-display text-[2.6rem] font-medium leading-[1.06] tracking-[-0.02em] text-[#28251F] sm:text-5xl sm:leading-[1.05] lg:text-[4.5rem] lg:leading-[1.04] xl:text-[5rem]">
                 <span className="block">Complete Printing</span>
                 <span className="block mt-1.5">
                   Solutions for{" "}
@@ -102,7 +99,7 @@ export default function Home() {
             </Reveal>
 
             <Reveal delay={0.2}>
-              <p className="mt-7 max-w-xl text-base leading-8 text-cream/70 sm:text-[17px] sm:leading-8">
+              <p className="mt-7 max-w-xl text-base leading-8 text-[#777168] sm:text-[17px] sm:leading-8">
                 From creative design and professional printing to powerful
                 marketing solutions, Noman Brothers brings your business ideas
                 to life with quality, care, and a premium finish.
@@ -111,68 +108,61 @@ export default function Home() {
 
             <Reveal delay={0.3}>
               <div className="mt-9 flex flex-wrap items-center gap-4">
-                <Link href="/services" className="btn-gold">
+                <Link href="/designing" className="btn-gold">
                   Explore Our Services
                   <ArrowRight className="h-4 w-4" />
-                </Link>
-                <Link href="/projects" className="btn-outline">
-                  View Our Projects
                 </Link>
               </div>
             </Reveal>
 
             <Reveal delay={0.4}>
-              <div className="mt-12 flex flex-wrap items-center gap-x-8 gap-y-4 text-sm text-cream/60">
+              <div className="mt-12 flex flex-wrap items-center gap-x-8 gap-y-4 text-sm text-[#777168]">
                 <div className="flex items-center gap-2">
-                  <span className="inline-block h-1.5 w-1.5 rounded-full bg-gold/70" />
+                  <span className="inline-block h-1.5 w-1.5 rounded-full bg-[#1A2A4A]" />
                   <span>Designing</span>
                 </div>
                 <div className="flex items-center gap-2">
-                  <span className="inline-block h-1.5 w-1.5 rounded-full bg-gold/70" />
+                  <span className="inline-block h-1.5 w-1.5 rounded-full bg-[#1A2A4A]" />
                   <span>Printing</span>
                 </div>
                 <div className="flex items-center gap-2">
-                  <span className="inline-block h-1.5 w-1.5 rounded-full bg-gold/70" />
+                  <span className="inline-block h-1.5 w-1.5 rounded-full bg-[#1A2A4A]" />
                   <span>Marketing</span>
                 </div>
-                <div className="hidden sm:block h-4 w-px bg-white/15" />
-                <div className="text-cream/45">
-                  Based in Karachi, Pakistan
-                </div>
+                <div className="hidden sm:block h-4 w-px bg-[#E8E1D5]" />
+                <div className="text-[#777168]">Based in Karachi, Pakistan</div>
               </div>
             </Reveal>
           </div>
 
           {/* Scroll cue */}
-          <div className="absolute bottom-8 left-1/2 -translate-x-1/2 hidden lg:flex flex-col items-center gap-3 text-cream/35">
+          <div className="absolute bottom-8 left-1/2 -translate-x-1/2 hidden lg:flex flex-col items-center gap-3 text-[#777168]">
             <span className="text-[10px] tracking-[0.35em] uppercase">Scroll</span>
-            <span className="h-10 w-px bg-white/20" />
+            <span className="h-10 w-px bg-[#E8E1D5]" />
           </div>
         </div>
 
         {/* Feature cards overlapping the hero bottom */}
         <div className="relative mx-auto max-w-[1400px] px-5 sm:px-6 lg:px-8 pb-0">
-          <div className="grid gap-px bg-white/10 sm:grid-cols-2 xl:grid-cols-4 border border-white/10 border-b-0">
+          <div className="grid gap-px bg-[#E8E1D5] sm:grid-cols-2 xl:grid-cols-4 border border-[#E8E1D5] border-b-0">
             {featureCards.map((card, i) => {
               const Icon = card.icon;
               return (
                 <Reveal key={card.title} delay={0.1 * i} y={24} className="h-full">
-                  <div className="group relative h-full bg-[#ffb27d]/90 backdrop-blur-sm p-7 lg:p-8 transition-all duration-300 hover:bg-[#ffb27d]">
-                    <div className="absolute top-0 left-0 h-px w-0 bg-gold/70 transition-all duration-500 group-hover:w-full" />
+                  <div className="group relative h-full bg-[#F1EBDD] p-7 lg:p-8 transition-all duration-300 hover:bg-[#FAF8F3]">
+                    <div className="absolute top-0 left-0 h-px w-0 bg-[#1A2A4A] transition-all duration-500 group-hover:w-full" />
                     <div className="flex items-start justify-between gap-4">
-                      <div className="inline-flex h-12 w-12 items-center justify-center border border-white/15 bg-white/[0.04] text-cream/70">
+                      <div className="inline-flex h-12 w-12 items-center justify-center border border-[#E8E1D5] bg-[#FAF8F3] text-[#777168]">
                         <Icon className="h-5 w-5" />
                       </div>
-                      <span className="font-display text-3xl text-white/5 group-hover:text-gold/15 transition-colors">
+                      <span className="font-display text-3xl text-[#E8E1D5] group-hover:text-[#1A2A4A] transition-colors">
                         0{i + 1}
                       </span>
                     </div>
-                    <h3 className="mt-6 font-display text-2xl text-cream tracking-tight">
+                    <h3 className="mt-6 font-display text-2xl text-[#28251F] group-hover:text-[#1A2A4A] transition-colors">
                       {card.title}
                     </h3>
-                    <p className="mt-3 text-sm leading-7 text-cream/60">
-                      {card.description}
-                    </p>
+                    <p className="mt-3 text-sm leading-7 text-[#777168]">{card.description}</p>
                   </div>
                 </Reveal>
               );
@@ -182,18 +172,18 @@ export default function Home() {
       </section>
 
       {/* ==================== TRUST STRIP ==================== */}
-      <section className="bg-[#ff9e4a] border-y border-white/5">
+      <section className="bg-[#F1EBDD] border-y border-[#E8E1D5]">
         <div className="mx-auto max-w-[1400px] px-5 sm:px-6 lg:px-8 py-8">
           <div className="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
-            <p className="text-sm text-cream/45 tracking-wide">
-              <span className="text-gold font-medium">Noman Brothers</span>
-              <span className="mx-3 text-white/15">—</span>
+            <p className="text-sm text-[#777168] tracking-wide">
+              <span className="text-[#1A2A4A] font-medium">Noman Brothers</span>
+              <span className="mx-3 text-[#E8E1D5]">—</span>
               Complete creative, printing &amp; marketing solutions for your business
             </p>
             <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
               {trustItems.map((item, i) => (
-                <span key={item} className="inline-flex items-center gap-3 text-[13px] text-cream/50">
-                  {i > 0 && <span className="hidden sm:inline-block h-1 w-1 rounded-full bg-cream/30" />}
+                <span key={item} className="inline-flex items-center gap-3 text-[13px] text-[#777168]">
+                  {i > 0 && <span className="hidden sm:inline-block h-1 w-1 rounded-full bg-[#1A2A4A]" />}
                   {item}
                 </span>
               ))}
@@ -203,12 +193,12 @@ export default function Home() {
       </section>
 
       {/* ==================== ABOUT (COMBINED) ==================== */}
-      <section className="bg-navy py-20 sm:py-24 lg:py-28">
+      <section className="bg-[#FAF8F3] py-20 sm:py-24 lg:py-28">
         <div className="mx-auto max-w-[1400px] px-5 sm:px-6 lg:px-8">
-          <div className="grid gap-12 lg:gap-16 lg:grid-cols-2 lg:items-center">
+          <div className="grid gap-12 lg:grid-cols-2 lg:items-center">
             <Reveal>
               <div className="relative">
-                <div className="relative aspect-[4/5] overflow-hidden border border-white/10">
+                <div className="relative aspect-[4/5] overflow-hidden border border-[#E8E1D5]">
                   <Image
                     src="/images/Printing image.jpg"
                     alt="Printing image by Noman Brothers"
@@ -218,20 +208,20 @@ export default function Home() {
                     className="object-cover"
                     sizes="(max-width: 1024px) 100vw, 50vw"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#ff9e4a]/55 via-transparent to-transparent" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#F1EBDD]/55 via-transparent to-transparent" />
                 </div>
-                <div className="absolute -top-4 -left-4 h-24 w-24 border-l border-t border-gold/40" />
+                <div className="absolute -top-4 -left-4 h-24 w-24 border-l border-t border-[#1A2A4A]/40" />
               </div>
             </Reveal>
 
             <Reveal delay={0.12}>
               <div className="lg:pl-4">
                 <p className="section-kicker">About Noman Brothers</p>
-                <h2 className="mt-6 font-display text-[2.2rem] font-medium leading-[1.12] tracking-[-0.02em] text-cream sm:text-4xl lg:text-5xl text-balance">
+                <h2 className="mt-6 font-display text-[2.2rem] font-medium leading-[1.12] tracking-[-0.02em] text-[#28251F] sm:text-4xl lg:text-5xl text-balance">
                   Design, print, and marketing{" "}
                   <span className="gold-accent italic">under one roof.</span>
                 </h2>
-                <p className="mt-6 max-w-xl text-base leading-8 text-cream/68">
+                <p className="mt-6 max-w-xl text-base leading-8 text-[#777168]">
                   Based in Karachi, Noman Brothers helps businesses look professional with
                   thoughtful design, quality printing, and practical marketing support—all
                   delivered with care and reliable service.
@@ -245,8 +235,8 @@ export default function Home() {
                     "Reliable, customer-first service",
                   ].map((item) => (
                     <div key={item} className="flex items-start gap-3">
-                      <CheckCircle2 className="mt-0.5 h-5 w-5 flex-none text-gold" />
-                      <span className="text-[15px] text-cream/78">{item}</span>
+                      <CheckCircle2 className="mt-0.5 h-5 w-5 flex-none text-[#1A2A4A]" />
+                      <span className="text-[15px] text-[#28251F]">{item}</span>
                     </div>
                   ))}
                 </div>
@@ -264,16 +254,16 @@ export default function Home() {
       </section>
 
       {/* ==================== THREE DIVISIONS ==================== */}
-      <section className="bg-[#ff9e4a] py-20 sm:py-24 lg:py-28 border-y border-white/5">
+      <section className="bg-[#F1EBDD] py-20 sm:py-24 lg:py-28 border-y border-[#E8E1D5]">
         <div className="mx-auto max-w-[1400px] px-5 sm:px-6 lg:px-8">
           <Reveal>
             <div className="max-w-2xl">
               <p className="section-kicker">What We Do</p>
-              <h2 className="mt-6 font-display text-[2.2rem] font-medium leading-[1.12] tracking-[-0.02em] text-cream sm:text-4xl lg:text-5xl text-balance">
+              <h2 className="mt-6 font-display text-[2.2rem] font-medium leading-[1.12] tracking-[-0.02em] text-[#28251F] sm:text-4xl lg:text-5xl text-balance">
                 Three divisions.{" "}
                 <span className="gold-accent italic">One complete solution.</span>
               </h2>
-              <p className="mt-6 text-base leading-8 text-cream/65">
+              <p className="mt-6 text-base leading-8 text-[#777168]">
                 Everything your business needs to look its best—designed, printed, and
                 promoted with a consistent standard of quality.
               </p>
@@ -281,11 +271,11 @@ export default function Home() {
           </Reveal>
 
           <div className="mt-14 grid gap-6 lg:grid-cols-3">
-            {divisions.map((div, i) => (
+            {sections.map((div, i) => (
               <Reveal key={div.id} delay={i * 0.1} className="h-full">
                 <Link
-                  href={`/services#${div.id}`}
-                  className="group relative flex h-full flex-col overflow-hidden border border-white/10 bg-[#ffb27d]/60 transition-all duration-500 hover:border-gold/30 hover:-translate-y-1"
+                  href={`/${div.id}`}
+                  className="group relative flex h-full flex-col overflow-hidden border border-[#E8E1D5] bg-white transition-all duration-500 hover:border-[#1A2A4A] hover:-translate-y-1"
                 >
                   <div className="relative aspect-[4/3] overflow-hidden">
                     <Image
@@ -295,21 +285,21 @@ export default function Home() {
                       className="object-cover img-zoom"
                       sizes="(max-width: 1024px) 100vw, 33vw"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#ffb27d] via-[#ffb27d]/20 to-transparent" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#F1EBDD] via-[#F1EBDD]/20 to-transparent" />
                     <div className="absolute top-5 left-5">
-                      <span className="inline-flex bg-[#ff9e4a]/70 backdrop-blur-sm border border-white/10 px-4 py-2 text-[10px] font-semibold tracking-[0.22em] uppercase text-gold">
+                      <span className="inline-flex bg-[#FAF8F3]/70 backdrop-blur-sm border border-[#E8E1D5] px-4 py-2 text-[10px] font-semibold tracking-[0.22em] uppercase text-[#1A2A4A]">
                         {div.eyebrow}
                       </span>
                     </div>
                   </div>
                   <div className="flex flex-1 flex-col p-7 lg:p-8">
-                    <h3 className="font-display text-3xl tracking-tight text-cream group-hover:text-gold transition-colors duration-300">
+                    <h3 className="font-display text-3xl tracking-tight text-[#28251F] group-hover:text-[#1A2A4A] transition-colors duration-300">
                       {div.name}
                     </h3>
-                    <p className="mt-4 text-[15px] leading-7 text-cream/62 flex-1">
+                    <p className="mt-4 text-[15px] leading-7 text-[#777168] flex-1">
                       {div.description}
                     </p>
-                    <div className="mt-7 inline-flex items-center gap-2 text-sm font-semibold text-gold">
+                    <div className="mt-7 inline-flex items-center gap-2 text-sm font-semibold text-[#1A2A4A]">
                       Explore {div.name}
                       <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                     </div>
@@ -322,42 +312,35 @@ export default function Home() {
       </section>
 
       {/* ==================== FEATURED SERVICES ==================== */}
-      <section className="bg-navy py-20 sm:py-24 lg:py-28">
+      <section className="bg-[#FAF8F3] py-20 sm:py-24 lg:py-28">
         <div className="mx-auto max-w-[1400px] px-5 sm:px-6 lg:px-8">
           <Reveal>
             <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
               <div className="max-w-2xl">
                 <p className="section-kicker">Featured Services</p>
-                <h2 className="mt-6 font-display text-[2.2rem] font-medium leading-[1.12] tracking-[-0.02em] text-cream sm:text-4xl lg:text-5xl text-balance">
+                <h2 className="mt-6 font-display text-[2.2rem] font-medium leading-[1.12] tracking-[-0.02em] text-[#28251F] sm:text-4xl lg:text-5xl text-balance">
                   Quality work for{" "}
                   <span className="gold-accent italic">every business need.</span>
                 </h2>
-                <p className="mt-6 text-base leading-8 text-cream/65">
+                <p className="mt-6 text-base leading-8 text-[#777168]">
                   From everyday business stationery to large-format prints and digital
                   creatives, we deliver work that looks sharp and feels professional.
                 </p>
               </div>
-              <Link
-                href="/services"
-                className="inline-flex items-center gap-2 text-sm font-semibold text-gold hover:text-gold-2 transition-colors self-start"
-              >
-                View all services
-                <ArrowRight className="h-4 w-4" />
-              </Link>
             </div>
           </Reveal>
 
           <div className="mt-14 grid gap-6 sm:grid-cols-2 xl:grid-cols-4">
             {[
-              { title: "Offset Printing", desc: "Consistent, high-volume printing for sharp professional results.", image: "https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?q=80&w=900&auto=format&fit=crop", tag: "Printing" },
-              { title: "Logo & Branding", desc: "Distinctive identities that make your business memorable.", image: "https://images.unsplash.com/photo-1626785774573-4b799315345d?q=80&w=900&auto=format&fit=crop", tag: "Designing" },
-              { title: "Boxes & Packaging", desc: "Custom packaging that protects your product and elevates your brand.", image: "/images/Boxes.jpg", tag: "Printing" },
-              { title: "Social Media Marketing", desc: "Engaging creatives that keep your brand active and visible.", image: "https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?q=80&w=900&auto=format&fit=crop", tag: "Marketing" },
-            ].map((item, i) => (
-              <Reveal key={item.title} delay={i * 0.08} className="h-full">
+              { title: "Offset Printing", desc: "Consistent, high-volume printing for sharp professional results.", image: "https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?q=80&w=900&auto=format&fit=crop", href: "/printing", tag: "Printing" },
+              { title: "Logo & Branding", desc: "Distinctive identities that make your business memorable.", image: "https://images.unsplash.com/photo-1626785774573-4b799315345d?q=80&w=900&auto=format&fit=crop", href: "/designing", tag: "Designing" },
+              { title: "Boxes & Packaging", desc: "Custom packaging that protects your product and elevates your brand.", image: "/images/Boxes.jpg", href: "/printing", tag: "Printing" },
+              { title: "Social Media Marketing", desc: "Engaging creatives that keep your brand active and visible.", image: "https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?q=80&w=900&auto=format&fit=crop", href: "/marketing", tag: "Marketing" },
+            ].map((item) => (
+              <Reveal key={item.title} delay={0.08} className="h-full">
                 <Link
-                  href="/services"
-                  className="group flex h-full flex-col border border-white/10 bg-[#ffb27d]/50 overflow-hidden transition-all duration-300 hover:border-gold/30 hover:-translate-y-1"
+                  href={item.href}
+                  className="group flex h-full flex-col border border-[#E8E1D5] bg-[#F1EBDD] overflow-hidden transition-all duration-300 hover:border-[#1A2A4A] hover:-translate-y-1"
                 >
                   <div className="relative aspect-[4/3] overflow-hidden">
                     <Image
@@ -367,17 +350,17 @@ export default function Home() {
                       className="object-cover img-zoom"
                       sizes="(max-width: 640px) 100vw, (max-width: 1280px) 50vw, 25vw"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#ffb27d]/80 via-transparent to-transparent" />
-                    <span className="absolute top-4 left-4 bg-[#ff9e4a]/70 backdrop-blur-sm border border-white/10 px-3 py-1.5 text-[10px] font-semibold tracking-[0.18em] uppercase text-gold">
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#F1EBDD]/80 via-transparent to-transparent" />
+                    <span className="absolute top-4 left-4 bg-[#FAF8F3]/70 backdrop-blur-sm border border-[#E8E1D5] px-3 py-1.5 text-[10px] font-semibold tracking-[0.18em] uppercase text-[#1A2A4A]">
                       {item.tag}
                     </span>
                   </div>
                   <div className="p-6 flex flex-col flex-1">
-                    <h3 className="font-display text-2xl text-cream group-hover:text-gold transition-colors">
+                    <h3 className="font-display text-2xl text-[#28251F] group-hover:text-[#1A2A4A] transition-colors">
                       {item.title}
                     </h3>
-                    <p className="mt-3 text-sm leading-7 text-cream/60 flex-1">{item.desc}</p>
-                    <span className="mt-5 inline-flex items-center gap-2 text-[13px] font-semibold text-gold/90">
+                    <p className="mt-3 text-sm leading-7 text-[#777168] flex-1">{item.desc}</p>
+                    <span className="mt-5 inline-flex items-center gap-2 text-[13px] font-semibold text-[#1A2A4A]">
                       Learn more <ArrowRight className="h-3.5 w-3.5" />
                     </span>
                   </div>
@@ -388,81 +371,18 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ==================== PROJECTS PREVIEW ==================== */}
-      <section className="bg-[#ff9e4a] py-20 sm:py-24 lg:py-28 border-y border-white/5">
-        <div className="mx-auto max-w-[1400px] px-5 sm:px-6 lg:px-8">
-          <Reveal>
-            <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
-              <div className="max-w-2xl">
-                <p className="section-kicker">Our Projects</p>
-                <h2 className="mt-6 font-display text-[2.2rem] font-medium leading-[1.12] tracking-[-0.02em] text-cream sm:text-4xl lg:text-5xl text-balance">
-                  Work that speaks for{" "}
-                  <span className="gold-accent italic">itself.</span>
-                </h2>
-                <p className="mt-6 text-base leading-8 text-cream/65">
-                  A glimpse of the kind of quality and detail we bring to every project.
-                  Explore our portfolio to see more.
-                </p>
-              </div>
-              <Link
-                href="/projects"
-                className="inline-flex items-center gap-2 text-sm font-semibold text-gold hover:text-gold-2 transition-colors self-start"
-              >
-                View all projects
-                <ArrowRight className="h-4 w-4" />
-              </Link>
-            </div>
-          </Reveal>
-
-          <div className="mt-14 grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
-            {featuredProjects.map((project, i) => (
-              <Reveal key={project.id} delay={i * 0.08}>
-                <Link
-                  href="/projects"
-                  className="group relative block aspect-[4/5] overflow-hidden border border-white/10 bg-[#ffb27d]"
-                >
-                  <Image
-                    src={project.image}
-                    alt={project.title}
-                    fill
-                    className="object-cover img-zoom"
-                    sizes="(max-width: 640px) 100vw, (max-width: 1280px) 50vw, 25vw"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#ff9e4a]/90 via-[#ff9e4a]/20 to-transparent opacity-90" />
-                  <div className="absolute inset-0 flex flex-col justify-end p-6">
-                    <span className="text-[10px] font-semibold tracking-[0.22em] uppercase text-gold">
-                      {project.category}
-                    </span>
-                    <h3 className="mt-2 font-display text-2xl text-cream leading-snug">
-                      {project.title}
-                    </h3>
-                    <span className="mt-4 inline-flex items-center gap-2 text-[13px] font-medium text-cream/70 opacity-0 translate-y-2 transition-all duration-300 group-hover:opacity-100 group-hover:translate-y-0">
-                      View project <ArrowUpRight className="h-4 w-4 text-gold" />
-                    </span>
-                  </div>
-                </Link>
-              </Reveal>
-            ))}
-          </div>
-
-          <p className="mt-8 text-xs text-cream/35">
-            * Portfolio images shown are sample visuals. Genuine Noman Brothers project photos can be added to this gallery.
-          </p>
-        </div>
-      </section>
-
       {/* ==================== WHY CHOOSE NB / VALUES ==================== */}
-      <section className="bg-navy py-20 sm:py-24 lg:py-28">
+      <section className="bg-[#F1EBDD] py-20 sm:py-24 lg:py-28">
         <div className="mx-auto max-w-[1400px] px-5 sm:px-6 lg:px-8">
           <div className="grid gap-14 lg:grid-cols-2 items-center">
             <Reveal>
               <div>
                 <p className="section-kicker">Why Choose Us</p>
-                <h2 className="mt-6 font-display text-[2.2rem] font-medium leading-[1.12] tracking-[-0.02em] text-cream sm:text-4xl lg:text-5xl text-balance">
+                <h2 className="mt-6 font-display text-[2.2rem] font-medium leading-[1.12] tracking-[-0.02em] text-[#28251F] sm:text-4xl lg:text-5xl text-balance">
                   Quality you can see.{" "}
                   <span className="gold-accent italic">Service you can trust.</span>
                 </h2>
-                <p className="mt-6 text-base leading-8 text-cream/65 max-w-xl">
+                <p className="mt-6 text-base leading-8 text-[#777168] max-w-xl">
                   We know how much your brand matters. That’s why we focus on the
                   details—from the first design concept to the final printed piece—so
                   your business always makes the right impression.
@@ -474,13 +394,13 @@ export default function Home() {
                     { title: "Professional finishing", desc: "Clean, sharp, and carefully produced materials that reflect your business standards." },
                     { title: "Customer-focused approach", desc: "We listen to your requirements and help you choose what works best for your goals." },
                   ].map((item) => (
-                    <div key={item.title} className="flex gap-4 border-b border-white/8 pb-6 last:border-b-0 last:pb-0">
-                      <div className="mt-1 flex h-10 w-10 flex-none items-center justify-center border border-gold/25 bg-gold/[0.07] text-gold">
+                    <div key={item.title} className="flex gap-4 border-b border-[#E8E1D5] pb-6 last:border-b-0 last:pb-0">
+                      <div className="mt-1 flex h-10 w-10 flex-none items-center justify-center border border-[#1A2A4A] bg-[#1A2A4A]/10 text-[#1A2A4A]">
                         <Star className="h-4 w-4" />
                       </div>
                       <div>
-                        <h3 className="text-base font-semibold text-cream">{item.title}</h3>
-                        <p className="mt-2 text-sm leading-7 text-cream/60">{item.desc}</p>
+                        <h3 className="text-base font-semibold text-[#28251F]">{item.title}</h3>
+                        <p className="mt-2 text-sm leading-7 text-[#777168]">{item.desc}</p>
                       </div>
                     </div>
                   ))}
@@ -490,7 +410,7 @@ export default function Home() {
 
             <Reveal delay={0.15}>
               <div className="relative">
-                <div className="relative aspect-[5/4] overflow-hidden border border-white/10">
+                <div className="relative aspect-[5/4] overflow-hidden border border-[#E8E1D5]">
                   <Image
                     src="https://images.unsplash.com/photo-1586281380349-632531db7ed4?q=75&w=1000&auto=format&fit=crop"
                     alt="Premium printed marketing materials"
@@ -500,13 +420,13 @@ export default function Home() {
                     className="object-cover"
                     sizes="(max-width: 1024px) 100vw, 50vw"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-tr from-[#ff9e4a]/50 to-transparent" />
+                  <div className="absolute inset-0 bg-gradient-to-tr from-[#F1EBDD]/50 to-transparent" />
                 </div>
-                <div className="absolute -bottom-5 -left-4 sm:-left-6 bg-[#ffb27d] border border-white/10 p-6 sm:p-7 shadow-xl max-w-[280px]">
-                  <p className="font-display text-2xl text-cream leading-snug">
-                    “Your idea, <span className="text-gold italic">beautifully</span> brought to life.”
+                <div className="absolute -bottom-5 -left-4 sm:-left-6 bg-[#F1EBDD] border border-[#E8E1D5] p-6 sm:p-7 shadow-xl max-w-[280px]">
+                  <p className="font-display text-2xl text-[#28251F] leading-snug">
+                    “Your idea, <span className="text-[#1A2A4A] italic">beautifully</span> brought to life.”
                   </p>
-                  <p className="mt-3 text-xs tracking-[0.18em] uppercase text-cream/45">Noman Brothers</p>
+                  <p className="mt-3 text-xs tracking-[0.18em] uppercase text-[#777168]">Noman Brothers</p>
                 </div>
               </div>
             </Reveal>
@@ -514,8 +434,33 @@ export default function Home() {
         </div>
       </section>
 
+      {/* ==================== OUR CLIENTS ==================== */}
+      <section className="bg-[#F1EBDD] py-20 sm:py-24 lg:py-28 border-y border-[#E8E1D5]">
+        <div className="mx-auto max-w-[1400px] px-5 sm:px-6 lg:px-8">
+          <Reveal>
+            <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+              <div className="max-w-2xl">
+                <p className="section-kicker">Our Clients</p>
+                <h2 className="mt-6 font-display text-[2.2rem] font-medium leading-[1.12] tracking-[-0.02em] text-[#28251F] sm:text-4xl lg:text-5xl text-balance">
+                  Trusted by businesses{" "}
+                  <span className="gold-accent italic">across Karachi.</span>
+                </h2>
+                <p className="mt-6 text-base leading-8 text-[#777168]">
+                  From local shops to growing brands, Noman Brothers works with a
+                  range of businesses that rely on our design, print, and marketing
+                  support.
+                </p>
+              </div>
+            </div>
+          </Reveal>
+          <p className="mt-10 text-sm text-[#777168]">
+            Client logos and names will be displayed here as they become available.
+          </p>
+        </div>
+      </section>
+
       {/* ==================== CTA ==================== */}
-      <section className="relative overflow-hidden bg-[#ff9e4a] py-20 sm:py-24">
+      <section className="relative overflow-hidden bg-[#FAF8F3] py-20 sm:py-24">
         <div className="absolute inset-0">
           <Image
             src="https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?q=70&w=1400&auto=format&fit=crop"
@@ -528,16 +473,16 @@ export default function Home() {
           />
           <div className="hero-overlay-strong absolute inset-0" />
         </div>
-        <div className="absolute top-0 left-0 right-0 h-px bg-white/10" />
+        <div className="absolute top-0 left-0 right-0 h-px bg-[#E8E1D5]" />
         <div className="relative mx-auto max-w-[1400px] px-5 sm:px-6 lg:px-8">
           <div className="flex flex-col gap-10 lg:flex-row lg:items-end lg:justify-between">
             <div className="max-w-2xl">
               <p className="section-kicker">Let&apos;s Work Together</p>
-              <h2 className="mt-6 font-display text-[2.2rem] font-medium leading-[1.12] tracking-[-0.02em] text-cream sm:text-4xl lg:text-5xl text-balance">
+              <h2 className="mt-6 font-display text-[2.2rem] font-medium leading-[1.12] tracking-[-0.02em] text-[#28251F] sm:text-4xl lg:text-5xl text-balance">
                 Ready to bring your{" "}
                 <span className="gold-accent italic">ideas to life?</span>
               </h2>
-              <p className="mt-6 text-base leading-8 text-cream/65">
+              <p className="mt-6 text-base leading-8 text-[#777168]">
                 Tell us what you need—design, printing, marketing, or a complete package.
                 We&apos;ll help you find the right solution for your business.
               </p>

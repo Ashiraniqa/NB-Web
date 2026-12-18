@@ -14,7 +14,7 @@ export function ServiceCard({
   division?: string;
 }) {
   return (
-    <div className="group flex h-full flex-col overflow-hidden border border-white/10 bg-[#ffb27d]/50 transition-all duration-300 hover:border-gold/30 hover:-translate-y-1">
+    <div className="group flex h-full flex-col overflow-hidden border border-[#E8E1D5] bg-[#F1EBDD] transition-all duration-300 hover:border-[#1A2A4A] hover:-translate-y-1">
       <div className="relative aspect-[4/3] overflow-hidden">
         <Image
           src={image}
@@ -25,21 +25,21 @@ export function ServiceCard({
           className="object-cover img-zoom"
           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#ffb27d]/70 via-transparent to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#F1EBDD]/70 via-transparent to-transparent" />
         {division && (
-          <span className="absolute top-4 left-4 bg-[#ff9e4a]/70 backdrop-blur-sm border border-white/10 px-3 py-1.5 text-[10px] font-semibold tracking-[0.18em] uppercase text-gold">
+          <span className="absolute top-4 left-4 bg-[#FAF8F3]/70 backdrop-blur-sm border border-[#E8E1D5] px-3 py-1.5 text-[10px] font-semibold tracking-[0.18em] uppercase text-[#1A2A4A]">
             {division}
           </span>
         )}
       </div>
       <div className="flex flex-1 flex-col p-6">
-        <h3 className="font-display text-2xl text-cream group-hover:text-gold transition-colors">
+        <h3 className="font-display text-2xl text-[#28251F] group-hover:text-[#1A2A4A] transition-colors">
           {title}
         </h3>
-        <p className="mt-3 text-sm leading-7 text-cream/60 flex-1">{description}</p>
+        <p className="mt-3 text-sm leading-7 text-[#777168] flex-1">{description}</p>
         <Link
           href={`/contact?service=${encodeURIComponent(title)}`}
-          className="mt-5 inline-flex items-center gap-2 text-[13px] font-semibold text-gold/90 hover:text-gold transition-colors"
+          className="mt-5 inline-flex items-center gap-2 text-[13px] font-semibold text-[#1A2A4A] hover:text-[#1A2A4A] transition-colors"
         >
           Enquire now <ArrowUpRight className="h-3.5 w-3.5" />
         </Link>

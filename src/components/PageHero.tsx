@@ -19,7 +19,7 @@ export function PageHero({
   compact = false,
 }: PageHeroProps) {
   return (
-    <section className="relative overflow-hidden bg-[#ff9e4a] pt-20">
+    <section className="relative overflow-hidden bg-[#FAF8F3] pt-20">
       <div className="absolute inset-0">
         <Image
           src={image}
@@ -43,15 +43,15 @@ export function PageHero({
           <p className={`section-kicker ${align === "center" ? "justify-center" : ""}`}>
             {eyebrow}
           </p>
-          <h1 className="mt-6 font-display text-[2.6rem] font-medium leading-[1.06] tracking-[-0.02em] text-cream sm:text-5xl sm:leading-[1.05] lg:text-[4.5rem] lg:leading-[1.04] xl:text-[5rem] text-balance">
+          <h1 className="mt-6 font-display text-[2.6rem] font-medium leading-[1.06] tracking-[-0.02em] text-[#28251F] sm:text-5xl sm:leading-[1.05] lg:text-[4.5rem] lg:leading-[1.04] xl:text-[5rem] text-balance">
             {title}
           </h1>
-          <p className="mt-7 max-w-2xl text-base leading-8 text-cream/70 sm:text-[17px] sm:leading-8 text-pretty">
+          <p className="mt-7 max-w-2xl text-base leading-8 text-[#777168] sm:text-[17px] sm:leading-8 text-pretty">
             {description}
           </p>
         </div>
       </div>
-      <div className="absolute bottom-0 left-0 right-0 h-px bg-white/10" />
+      <div className="absolute bottom-0 left-0 right-0 h-px bg-[#FAF8F3]" />
     </section>
   );
 }

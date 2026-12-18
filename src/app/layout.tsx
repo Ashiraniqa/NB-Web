@@ -85,7 +85,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${display.variable} ${body.variable} h-full`}>
-      <body className="min-h-full flex flex-col bg-navy text-cream antialiased">
+      <body className="min-h-full flex flex-col bg-navy text-[#28251F] antialiased">
         <Navbar />
         <div className="flex-1 flex flex-col">{children}</div>
         <Footer />

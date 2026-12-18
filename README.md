@@ -17,11 +17,9 @@ Notes:
 - For production, verify your domain in Resend and set `CONTACT_FROM_EMAIL` to an address on that domain (e.g. `website@nomanbrothers.com`).
 - Never commit real API keys.
 
-## Replace sample portfolio content
+## Branding assets
 
-- Project images in `src/lib/projects.ts` are sample placeholders. Replace with genuine Noman Brothers project photos (put files in `public/images/projects/` and update the image paths).
-- Insight articles in `src/lib/insights.ts` are starter content and can be edited/replaced with real company updates.
-- The official logo extracted from `NB LOGO.pdf` is at `public/logo/nb-logo-official.png` (also used for `src/app/icon.png` and `public/logo/nb-logo-icon.png`).
+- The official logo is at `public/logo/nb-logo.png` (also used for `src/app/icon.png`).
 
 ## Google Map
 

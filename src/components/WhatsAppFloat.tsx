@@ -8,7 +8,7 @@ export function WhatsAppFloat() {
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Chat with Noman Brothers on WhatsApp"
-      className="fixed bottom-5 right-5 sm:bottom-7 sm:right-7 z-40 inline-flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-[0_8px_24px_rgba(0,0,0,0.35)] transition-all duration-300 hover:scale-105 hover:shadow-[0_10px_28px_rgba(0,0,0,0.4)] focus:outline-none focus-visible:ring-2 focus-visible:ring-gold-2"
+      className="fixed bottom-5 right-5 sm:bottom-7 sm:right-7 z-40 inline-flex h-14 w-14 items-center justify-center rounded-full bg-[#1A2A4A] text-white shadow-[0_8px_24px_rgba(0,0,0,0.35)] transition-all duration-300 hover:scale-105 hover:shadow-[0_10px_28px_rgba(0,0,0,0.4)] focus:outline-none focus-visible:ring-2 focus-visible:ring-gold-2"
     >
       <MessageCircle className="h-7 w-7" fill="currentColor" strokeWidth={1.5} />
       <span className="sr-only">WhatsApp</span>
@@ -30,9 +30,9 @@ export function WhatsAppButton({
   const base =
     "inline-flex items-center justify-center gap-2 px-7 py-3.5 text-[13px] font-semibold tracking-[0.03em] transition-all duration-300 hover:-translate-y-0.5";
   const styles = {
-    gold: "bg-gold text-[#1a0b02] hover:bg-gold-2 hover:shadow-[0_8px_20px_rgba(0,0,0,0.2)]",
-    outline: "border border-white/20 text-cream hover:border-gold/50 hover:text-gold-2 hover:bg-white/[0.04]",
-    green: "bg-[#25D366] text-white hover:bg-[#1fb85a] hover:shadow-[0_8px_20px_rgba(0,0,0,0.25)]",
+    gold: "bg-[#1A2A4A] text-white hover:bg-[#1A2A4A] hover:shadow-[0_8px_20px_rgba(0,0,0,0.2)]",
+    outline: "border border-[#E8E1D5] text-[#28251F] hover:border-[#1A2A4A] hover:text-[#1A2A4A] hover:bg-[#FAF8F3]",
+    green: "bg-[#1A2A4A] text-white hover:bg-[#1A2A4A] hover:shadow-[0_8px_20px_rgba(0,0,0,0.25)]",
   };
   return (
     <a

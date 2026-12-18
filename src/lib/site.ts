@@ -26,9 +26,11 @@
     "https://www.google.com/maps/search/?api=1&query=2-A%2C+Mezzanine+Floor%2C+Fahim+Manzil%2C+Pakistan+Chowk%2C+Karachi%2C+Pakistan",
   nav: [
     { label: "Home", href: "/" },
-    { label: "Services", href: "/services" },
-    { label: "Our Projects", href: "/projects" },
-    { label: "Contact Us", href: "/contact" },
+    { label: "About Us", href: "/about" },
+    { label: "Designing", href: "/designing" },
+    { label: "Printing", href: "/printing" },
+    { label: "Marketing", href: "/marketing" },
+    { label: "Contact", href: "/contact" },
   ],
 } as const;
 
