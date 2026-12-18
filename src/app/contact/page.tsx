@@ -1,0 +1,225 @@
+﻿import type { Metadata } from "next";
+import { Mail, MapPin, Phone, Clock, ArrowUpRight, MessageCircle } from "lucide-react";
+import { PageHero } from "@/components/PageHero";
+import { Reveal } from "@/components/Reveal";
+import { ContactForm } from "@/components/ContactForm";
+import { site, whatsappLink } from "@/lib/site";
+
+export const metadata: Metadata = {
+  title: "Contact Us",
+  description:
+    "Contact Noman Brothers in Karachi for designing, printing, and marketing enquiries. Visit us at Pakistan Chowk or reach us by phone, WhatsApp, or email.",
+  alternates: { canonical: "/contact" },
+};
+
+export default async function ContactPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ service?: string }>;
+}) {
+  const { service } = await searchParams;
+  const defaultService = typeof service === "string" ? service : "";
+
+  return (
+    <main className="flex-1">
+      <PageHero
+        eyebrow="Contact Us"
+        title={
+          <>
+            Let&apos;s bring your{" "}
+            <span className="gold-accent italic">ideas to life.</span>
+          </>
+        }
+        description="Have a project in mind? Need a quote or some guidance? Reach out to Noman Brothers — we're here to help."
+        image="https://images.unsplash.com/photo-1611532736597-de2d4265fba3?q=80&w=1800&auto=format&fit=crop"
+      />
+
+      <section className="bg-navy py-20 sm:py-24 lg:py-28">
+        <div className="mx-auto max-w-[1400px] px-5 sm:px-6 lg:px-8">
+          <div className="grid gap-12 lg:grid-cols-12 lg:gap-10">
+            {/* Contact details */}
+            <div className="lg:col-span-5">
+              <Reveal>
+                <p className="section-kicker">Get In Touch</p>
+                <h2 className="mt-6 font-display text-[2.2rem] font-medium leading-[1.12] tracking-[-0.02em] text-cream sm:text-4xl lg:text-5xl text-balance">
+                  We&apos;d love to hear{" "}
+                  <span className="gold-accent italic">from you.</span>
+                </h2>
+                <p className="mt-6 text-base leading-8 text-cream/65">
+                  Visit our office, give us a call, or send a message. Whether it&apos;s
+                  a quick question or a full project brief, we&apos;re ready to assist.
+                </p>
+              </Reveal>
+
+              <div className="mt-10 space-y-6">
+                <Reveal delay={0.05}>
+                  <div className="flex gap-4 border border-white/10 bg-[#111a2e]/40 p-6">
+                    <div className="flex h-11 w-11 flex-none items-center justify-center border border-gold/25 bg-gold/[0.07] text-gold">
+                      <MapPin className="h-5 w-5" />
+                    </div>
+                    <div>
+                      <h3 className="text-sm font-semibold tracking-wide text-cream">Office Address</h3>
+                      <p className="mt-2 text-[15px] leading-7 text-cream/65">
+                        {site.addressLines.map((line, i) => (
+                          <span key={i} className="block">{line}</span>
+                        ))}
+                      </p>
+                      <a
+                        href={site.mapDirectionsUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="mt-3 inline-flex items-center gap-2 text-sm font-medium text-gold hover:text-gold-2 transition-colors"
+                      >
+                        Get directions <ArrowUpRight className="h-4 w-4" />
+                      </a>
+                    </div>
+                  </div>
+                </Reveal>
+
+                <Reveal delay={0.1}>
+                  <div className="flex gap-4 border border-white/10 bg-[#111a2e]/40 p-6">
+                    <div className="flex h-11 w-11 flex-none items-center justify-center border border-gold/25 bg-gold/[0.07] text-gold">
+                      <Phone className="h-5 w-5" />
+                    </div>
+                    <div>
+                      <h3 className="text-sm font-semibold tracking-wide text-cream">Phone Numbers</h3>
+                      <div className="mt-2 space-y-1.5">
+                        {site.phoneDisplay.map((p, i) => (
+                          <a
+                            key={p}
+                            href={`tel:${site.phoneTel[i]}`}
+                            className="block text-[15px] text-cream/65 hover:text-gold transition-colors"
+                          >
+                            {p}
+                            {i === 2 && <span className="ml-2 text-xs text-gold/70">(Mobile / WhatsApp)</span>}
+                          </a>
+                        ))}
+                      </div>
+                    </div>
+                  </div>
+                </Reveal>
+
+                <Reveal delay={0.15}>
+                  <div className="flex gap-4 border border-white/10 bg-[#111a2e]/40 p-6">
+                    <div className="flex h-11 w-11 flex-none items-center justify-center border border-gold/25 bg-gold/[0.07] text-gold">
+                      <Mail className="h-5 w-5" />
+                    </div>
+                    <div>
+                      <h3 className="text-sm font-semibold tracking-wide text-cream">Email</h3>
+                      <a
+                        href={`mailto:${site.email}`}
+                        className="mt-2 block text-[15px] text-cream/65 hover:text-gold transition-colors break-all"
+                      >
+                        {site.email}
+                      </a>
+                    </div>
+                  </div>
+                </Reveal>
+
+                <Reveal delay={0.2}>
+                  <div className="flex gap-4 border border-white/10 bg-[#111a2e]/40 p-6">
+                    <div className="flex h-11 w-11 flex-none items-center justify-center border border-gold/25 bg-gold/[0.07] text-gold">
+                      <Clock className="h-5 w-5" />
+                    </div>
+                    <div>
+                      <h3 className="text-sm font-semibold tracking-wide text-cream">Business Hours</h3>
+                      <p className="mt-2 text-[15px] leading-7 text-cream/65">
+                        Call or visit us for enquiries.
+                        <span className="block text-cream/45 text-sm mt-1">
+                          Hours may vary — please call ahead to confirm availability.
+                        </span>
+                      </p>
+                    </div>
+                  </div>
+                </Reveal>
+              </div>
+
+              <Reveal delay={0.25}>
+                <div className="mt-8 flex flex-wrap gap-4">
+                  <a
+                    href={whatsappLink("Hello Noman Brothers, I would like to enquire about your services.")}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 border border-white/10 bg-[#25D366] px-7 py-3.5 text-[13px] font-semibold tracking-[0.03em] text-white shadow-[0_8px_20px_rgba(0,0,0,0.2)] transition-all duration-300 hover:bg-[#1fb85a] hover:-translate-y-0.5 hover:shadow-[0_10px_24px_rgba(0,0,0,0.25)]"
+                  >
+                    <MessageCircle className="h-4 w-4" />
+                    Chat on WhatsApp
+                  </a>
+                  <a
+                    href={site.facebookUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn-outline"
+                  >
+                    Facebook
+                    <ArrowUpRight className="h-4 w-4" />
+                  </a>
+                </div>
+              </Reveal>
+            </div>
+
+            {/* Form */}
+            <div className="lg:col-span-7">
+              <Reveal delay={0.1}>
+                <div className="border border-white/10 bg-[#111a2e]/40 p-7 sm:p-9 lg:p-10">
+                  <p className="text-[11px] font-semibold tracking-[0.25em] uppercase text-gold">Send an Enquiry</p>
+                  <h2 className="mt-4 font-display text-[1.9rem] font-medium leading-[1.15] tracking-[-0.02em] text-cream sm:text-3xl">
+                    Tell us about your project
+                  </h2>
+                  <p className="mt-3 text-[15px] leading-7 text-cream/60">
+                    Fill in the details below and we&apos;ll get back to you. For a quick response, you can also message us on WhatsApp.
+                  </p>
+                  <div className="mt-8">
+                    <ContactForm defaultService={defaultService} />
+                  </div>
+                </div>
+              </Reveal>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Map */}
+      <section className="bg-[#0a1020] border-t border-white/5">
+        <div className="mx-auto max-w-[1400px] px-5 sm:px-6 lg:px-8 py-16 sm:py-20">
+          <Reveal>
+            <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
+              <div>
+                <p className="section-kicker">Find Us</p>
+                <h2 className="mt-6 font-display text-[2.2rem] font-medium leading-[1.12] tracking-[-0.02em] text-cream sm:text-4xl lg:text-5xl">
+                  Visit our office in <span className="gold-accent italic">Karachi.</span>
+                </h2>
+                <p className="mt-4 text-[15px] leading-7 text-cream/60 max-w-2xl">
+                  {site.addressFull}
+                </p>
+              </div>
+              <a
+                href={site.mapDirectionsUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 text-sm font-semibold text-gold hover:text-gold-2 transition-colors self-start"
+              >
+                Open in Google Maps <ArrowUpRight className="h-4 w-4" />
+              </a>
+            </div>
+          </Reveal>
+
+          <Reveal delay={0.1}>
+            <div className="mt-10 overflow-hidden border border-white/10 bg-[#111a2e]">
+              <div className="aspect-[16/9] md:aspect-[21/9] w-full">
+                <iframe
+                  title="Noman Brothers office location on Google Maps"
+                  src={site.mapEmbedUrl}
+                  className="h-full w-full grayscale-[20%] contrast-[1.05]"
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                  allowFullScreen
+                />
+              </div>
+            </div>
+          </Reveal>
+        </div>
+      </section>
+    </main>
+  );
+}

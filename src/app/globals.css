@@ -1,26 +1,146 @@
-@import "tailwindcss";
+﻿@import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --nb-navy: #0b1220;
+  --nb-navy-2: #111a2d;
+  --nb-ink: #070b14;
+  --nb-gold: #b89b6a;
+  --nb-gold-2: #d4c19c;
+  --nb-cream: #f5f0e6;
+  --nb-muted: #a9b1bd;
+  --nb-veil: rgba(7, 11, 20, 0.78);
+  --nb-veil-strong: rgba(7, 11, 20, 0.86);
+  --background: #0b1220;
+  --foreground: #f5f0e6;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-navy: var(--nb-navy);
+  --color-navy-2: var(--nb-navy-2);
+  --color-ink: var(--nb-ink);
+  --color-gold: var(--nb-gold);
+  --color-gold-2: var(--nb-gold-2);
+  --color-cream: var(--nb-cream);
+  --color-muted: var(--nb-muted);
+  --font-sans: var(--font-body);
+  --font-serif: var(--font-display);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--nb-navy);
+  color: var(--nb-cream);
+  font-family: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: rgba(184, 155, 106, 0.3);
+  color: #fff;
+}
+
+.font-display {
+  font-family: var(--font-display), ui-serif, Georgia, serif;
+}
+
+/* One calm, even veil for cinematic photography. */
+.hero-overlay {
+  background: var(--nb-veil);
+}
+.hero-overlay-strong {
+  background: var(--nb-veil-strong);
+}
+
+/* Subtle grain keeps large dark fields from feeling flat. */
+.grain::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.025;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+.section-kicker {
+  @apply inline-flex items-center gap-3 text-[10px] sm:text-[11px] font-medium tracking-[0.24em] uppercase text-gold;
+}
+.section-kicker::before {
+  content: "";
+  @apply inline-block h-px w-7 bg-gold/60;
+}
+
+/* Restrained champagne accent for key phrases. */
+.gold-accent {
+  color: var(--nb-gold-2);
+}
+/* Legacy name retained as an alias so no markup is broken. */
+.gold-gradient-text {
+  color: var(--nb-gold-2);
+}
+
+.btn-gold {
+  @apply inline-flex items-center justify-center gap-2 rounded-none bg-gold px-7 py-3.5 text-[13px] font-semibold tracking-[0.03em] text-[#0b1220] transition-all duration-300;
+}
+.btn-gold:hover {
+  @apply bg-gold-2 shadow-[0_8px_20px_rgba(0,0,0,0.22)] -translate-y-0.5;
+}
+
+.btn-outline {
+  @apply inline-flex items-center justify-center gap-2 rounded-none border border-white/20 bg-transparent px-7 py-3.5 text-[13px] font-semibold tracking-[0.03em] text-cream transition-all duration-300;
+}
+.btn-outline:hover {
+  @apply border-gold/50 bg-white/[0.04] text-gold-2 -translate-y-0.5;
+}
+
+.card-surface {
+  @apply bg-navy-2/70 border border-white/10 backdrop-blur-sm;
+}
+
+/* form controls */
+.field-label {
+  @apply block text-sm font-medium text-cream/90 mb-2;
+}
+.field-input {
+  @apply w-full rounded-none border border-white/15 bg-white/[0.04] px-4 py-3.5 text-sm text-cream placeholder:text-white/30 outline-none transition-all duration-200;
+}
+.field-input:focus {
+  @apply border-gold/60 ring-1 ring-gold/20 bg-white/[0.07];
+}
+.field-input.error {
+  @apply border-red-400/70 ring-1 ring-red-400/20;
+}
+.field-error {
+  @apply mt-1.5 text-xs text-red-300;
+}
+
+/* prose-like article */
+.article-body p {
+  @apply text-cream/75 leading-8 mb-6 text-[17px];
+}
+.article-body p:last-child {
+  @apply mb-0;
+}
+
+/* image hover zoom helper */
+.img-zoom {
+  @apply transition-transform duration-700 ease-out;
+}
+.group:hover .img-zoom,
+.group:focus-within .img-zoom {
+  transform: scale(1.03);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .img-zoom,
+  .btn-gold,
+  .btn-outline {
+    transition: none !important;
+    transform: none !important;
+  }
 }
