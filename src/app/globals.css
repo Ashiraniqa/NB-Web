@@ -1,17 +1,17 @@
 ﻿@import "tailwindcss";
 
 :root {
-  --nb-navy: #0b1220;
-  --nb-navy-2: #111a2d;
-  --nb-ink: #070b14;
-  --nb-gold: #b89b6a;
-  --nb-gold-2: #d4c19c;
-  --nb-cream: #f5f0e6;
-  --nb-muted: #a9b1bd;
-  --nb-veil: rgba(7, 11, 20, 0.78);
-  --nb-veil-strong: rgba(7, 11, 20, 0.86);
-  --background: #0b1220;
-  --foreground: #f5f0e6;
+  --nb-navy: #ff9e4a;
+  --nb-navy-2: #ffb27d;
+  --nb-ink: #ff9e4a;
+  --nb-gold: #ff9e4a;
+  --nb-gold-2: #ffc08a;
+  --nb-cream: #ffffff;
+  --nb-muted: #ffffff;
+  --nb-veil: rgba(255, 158, 74, 0.78);
+  --nb-veil-strong: rgba(255, 158, 74, 0.86);
+  --background: #ff9e4a;
+  --foreground: #ffffff;
 }
 
 @theme inline {
@@ -40,7 +40,7 @@ body {
 }
 
 ::selection {
-  background: rgba(184, 155, 106, 0.3);
+  background: rgba(255, 158, 74, 0.3);
   color: #fff;
 }
 
@@ -85,7 +85,7 @@ body {
 }
 
 .btn-gold {
-  @apply inline-flex items-center justify-center gap-2 rounded-none bg-gold px-7 py-3.5 text-[13px] font-semibold tracking-[0.03em] text-[#0b1220] transition-all duration-300;
+  @apply inline-flex items-center justify-center gap-2 rounded-none bg-gold px-7 py-3.5 text-[13px] font-semibold tracking-[0.03em] text-[#1a0b02] transition-all duration-300;
 }
 .btn-gold:hover {
   @apply bg-gold-2 shadow-[0_8px_20px_rgba(0,0,0,0.22)] -translate-y-0.5;

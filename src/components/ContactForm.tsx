@@ -195,9 +195,9 @@ export function ContactForm({
             onChange={onChange}
             className={`field-input ${errors.service ? "error" : ""} ${!data.service ? "text-white/35" : ""}`}
           >
-            <option value="" className="bg-[#111a2e] text-white">Select a service</option>
+            <option value="" className="bg-[#ffb27d] text-white">Select a service</option>
             {serviceOptions.map((s) => (
-              <option key={s} value={s} className="bg-[#111a2e] text-white">
+              <option key={s} value={s} className="bg-[#ffb27d] text-white">
                 {s}
               </option>
             ))}

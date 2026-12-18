@@ -81,7 +81,7 @@ export async function POST(request: Request) {
 
   const html = `
     <div style="font-family:Arial,Helvetica,sans-serif;line-height:1.6;color:#111">
-      <h2 style="margin:0 0 12px;color:#0b1220">New Website Enquiry</h2>
+      <h2 style="margin:0 0 12px;color:#1a0b02">New Website Enquiry</h2>
       <p style="margin:0 0 16px;color:#444">A new enquiry was submitted on the Noman Brothers website.</p>
       <table cellpadding="6" cellspacing="0" style="border-collapse:collapse">
         <tr><td style="font-weight:bold;color:#333">Name</td><td>${escapeHtml(name)}</td></tr>

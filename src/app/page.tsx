@@ -65,7 +65,7 @@ export default function Home() {
   return (
     <main className="flex-1">
       {/* ==================== HERO ==================== */}
-      <section className="relative min-h-[100svh] overflow-hidden bg-[#070b14] pt-20">
+      <section className="relative min-h-[100svh] overflow-hidden bg-[#ff9e4a] pt-20">
         {/* Background image */}
         <div className="absolute inset-0">
           <Image
@@ -157,7 +157,7 @@ export default function Home() {
               const Icon = card.icon;
               return (
                 <Reveal key={card.title} delay={0.1 * i} y={24} className="h-full">
-                  <div className="group relative h-full bg-[#111a2e]/90 backdrop-blur-sm p-7 lg:p-8 transition-all duration-300 hover:bg-[#162038]">
+                  <div className="group relative h-full bg-[#ffb27d]/90 backdrop-blur-sm p-7 lg:p-8 transition-all duration-300 hover:bg-[#ffb27d]">
                     <div className="absolute top-0 left-0 h-px w-0 bg-gold/70 transition-all duration-500 group-hover:w-full" />
                     <div className="flex items-start justify-between gap-4">
                       <div className="inline-flex h-12 w-12 items-center justify-center border border-white/15 bg-white/[0.04] text-cream/70">
@@ -182,7 +182,7 @@ export default function Home() {
       </section>
 
       {/* ==================== TRUST STRIP ==================== */}
-      <section className="bg-[#0a1020] border-y border-white/5">
+      <section className="bg-[#ff9e4a] border-y border-white/5">
         <div className="mx-auto max-w-[1400px] px-5 sm:px-6 lg:px-8 py-8">
           <div className="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
             <p className="text-sm text-cream/45 tracking-wide">
@@ -218,7 +218,7 @@ export default function Home() {
                     className="object-cover"
                     sizes="(max-width: 1024px) 100vw, 50vw"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#0b1220]/55 via-transparent to-transparent" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#ff9e4a]/55 via-transparent to-transparent" />
                 </div>
                 <div className="absolute -top-4 -left-4 h-24 w-24 border-l border-t border-gold/40" />
               </div>
@@ -264,7 +264,7 @@ export default function Home() {
       </section>
 
       {/* ==================== THREE DIVISIONS ==================== */}
-      <section className="bg-[#0a1020] py-20 sm:py-24 lg:py-28 border-y border-white/5">
+      <section className="bg-[#ff9e4a] py-20 sm:py-24 lg:py-28 border-y border-white/5">
         <div className="mx-auto max-w-[1400px] px-5 sm:px-6 lg:px-8">
           <Reveal>
             <div className="max-w-2xl">
@@ -285,7 +285,7 @@ export default function Home() {
               <Reveal key={div.id} delay={i * 0.1} className="h-full">
                 <Link
                   href={`/services#${div.id}`}
-                  className="group relative flex h-full flex-col overflow-hidden border border-white/10 bg-[#111a2e]/60 transition-all duration-500 hover:border-gold/30 hover:-translate-y-1"
+                  className="group relative flex h-full flex-col overflow-hidden border border-white/10 bg-[#ffb27d]/60 transition-all duration-500 hover:border-gold/30 hover:-translate-y-1"
                 >
                   <div className="relative aspect-[4/3] overflow-hidden">
                     <Image
@@ -295,9 +295,9 @@ export default function Home() {
                       className="object-cover img-zoom"
                       sizes="(max-width: 1024px) 100vw, 33vw"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#111a2e] via-[#111a2e]/20 to-transparent" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#ffb27d] via-[#ffb27d]/20 to-transparent" />
                     <div className="absolute top-5 left-5">
-                      <span className="inline-flex bg-[#0b1220]/70 backdrop-blur-sm border border-white/10 px-4 py-2 text-[10px] font-semibold tracking-[0.22em] uppercase text-gold">
+                      <span className="inline-flex bg-[#ff9e4a]/70 backdrop-blur-sm border border-white/10 px-4 py-2 text-[10px] font-semibold tracking-[0.22em] uppercase text-gold">
                         {div.eyebrow}
                       </span>
                     </div>
@@ -357,7 +357,7 @@ export default function Home() {
               <Reveal key={item.title} delay={i * 0.08} className="h-full">
                 <Link
                   href="/services"
-                  className="group flex h-full flex-col border border-white/10 bg-[#111a2e]/50 overflow-hidden transition-all duration-300 hover:border-gold/30 hover:-translate-y-1"
+                  className="group flex h-full flex-col border border-white/10 bg-[#ffb27d]/50 overflow-hidden transition-all duration-300 hover:border-gold/30 hover:-translate-y-1"
                 >
                   <div className="relative aspect-[4/3] overflow-hidden">
                     <Image
@@ -367,8 +367,8 @@ export default function Home() {
                       className="object-cover img-zoom"
                       sizes="(max-width: 640px) 100vw, (max-width: 1280px) 50vw, 25vw"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#111a2e]/80 via-transparent to-transparent" />
-                    <span className="absolute top-4 left-4 bg-[#0b1220]/70 backdrop-blur-sm border border-white/10 px-3 py-1.5 text-[10px] font-semibold tracking-[0.18em] uppercase text-gold">
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#ffb27d]/80 via-transparent to-transparent" />
+                    <span className="absolute top-4 left-4 bg-[#ff9e4a]/70 backdrop-blur-sm border border-white/10 px-3 py-1.5 text-[10px] font-semibold tracking-[0.18em] uppercase text-gold">
                       {item.tag}
                     </span>
                   </div>
@@ -389,7 +389,7 @@ export default function Home() {
       </section>
 
       {/* ==================== PROJECTS PREVIEW ==================== */}
-      <section className="bg-[#0a1020] py-20 sm:py-24 lg:py-28 border-y border-white/5">
+      <section className="bg-[#ff9e4a] py-20 sm:py-24 lg:py-28 border-y border-white/5">
         <div className="mx-auto max-w-[1400px] px-5 sm:px-6 lg:px-8">
           <Reveal>
             <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
@@ -419,7 +419,7 @@ export default function Home() {
               <Reveal key={project.id} delay={i * 0.08}>
                 <Link
                   href="/projects"
-                  className="group relative block aspect-[4/5] overflow-hidden border border-white/10 bg-[#111a2e]"
+                  className="group relative block aspect-[4/5] overflow-hidden border border-white/10 bg-[#ffb27d]"
                 >
                   <Image
                     src={project.image}
@@ -428,7 +428,7 @@ export default function Home() {
                     className="object-cover img-zoom"
                     sizes="(max-width: 640px) 100vw, (max-width: 1280px) 50vw, 25vw"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#070b14]/90 via-[#070b14]/20 to-transparent opacity-90" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#ff9e4a]/90 via-[#ff9e4a]/20 to-transparent opacity-90" />
                   <div className="absolute inset-0 flex flex-col justify-end p-6">
                     <span className="text-[10px] font-semibold tracking-[0.22em] uppercase text-gold">
                       {project.category}
@@ -500,9 +500,9 @@ export default function Home() {
                     className="object-cover"
                     sizes="(max-width: 1024px) 100vw, 50vw"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-tr from-[#0b1220]/50 to-transparent" />
+                  <div className="absolute inset-0 bg-gradient-to-tr from-[#ff9e4a]/50 to-transparent" />
                 </div>
-                <div className="absolute -bottom-5 -left-4 sm:-left-6 bg-[#111a2e] border border-white/10 p-6 sm:p-7 shadow-xl max-w-[280px]">
+                <div className="absolute -bottom-5 -left-4 sm:-left-6 bg-[#ffb27d] border border-white/10 p-6 sm:p-7 shadow-xl max-w-[280px]">
                   <p className="font-display text-2xl text-cream leading-snug">
                     “Your idea, <span className="text-gold italic">beautifully</span> brought to life.”
                   </p>
@@ -515,7 +515,7 @@ export default function Home() {
       </section>
 
       {/* ==================== CTA ==================== */}
-      <section className="relative overflow-hidden bg-[#070b14] py-20 sm:py-24">
+      <section className="relative overflow-hidden bg-[#ff9e4a] py-20 sm:py-24">
         <div className="absolute inset-0">
           <Image
             src="https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?q=70&w=1400&auto=format&fit=crop"

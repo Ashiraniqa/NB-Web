@@ -30,7 +30,7 @@ export function WhatsAppButton({
   const base =
     "inline-flex items-center justify-center gap-2 px-7 py-3.5 text-[13px] font-semibold tracking-[0.03em] transition-all duration-300 hover:-translate-y-0.5";
   const styles = {
-    gold: "bg-gold text-[#0b1220] hover:bg-gold-2 hover:shadow-[0_8px_20px_rgba(0,0,0,0.2)]",
+    gold: "bg-gold text-[#1a0b02] hover:bg-gold-2 hover:shadow-[0_8px_20px_rgba(0,0,0,0.2)]",
     outline: "border border-white/20 text-cream hover:border-gold/50 hover:text-gold-2 hover:bg-white/[0.04]",
     green: "bg-[#25D366] text-white hover:bg-[#1fb85a] hover:shadow-[0_8px_20px_rgba(0,0,0,0.25)]",
   };

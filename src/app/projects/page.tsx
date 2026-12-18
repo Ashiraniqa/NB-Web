@@ -55,7 +55,7 @@ export default function ProjectsPage() {
       </section>
 
       {/* CTA */}
-      <section className="relative overflow-hidden bg-[#070b14] py-20 sm:py-24 border-t border-white/5">
+      <section className="relative overflow-hidden bg-[#ff9e4a] py-20 sm:py-24 border-t border-white/5">
         <div className="absolute top-0 left-0 right-0 h-px bg-white/10" />
         <div className="relative mx-auto max-w-[1400px] px-5 sm:px-6 lg:px-8">
           <div className="flex flex-col gap-10 lg:flex-row lg:items-end lg:justify-between">

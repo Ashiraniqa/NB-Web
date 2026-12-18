@@ -66,7 +66,7 @@ export function ProjectsGallery() {
                 onClick={() => setActive(cat)}
                 className={`px-5 py-2.5 text-[13px] font-medium tracking-wide border transition-all duration-200 ${
                   isActive
-                    ? "bg-gold text-[#0b1220] border-gold"
+                    ? "bg-gold text-[#1a0b02] border-gold"
                     : "bg-transparent text-cream/70 border-white/15 hover:border-gold/40 hover:text-cream"
                 }`}
               >
@@ -84,7 +84,7 @@ export function ProjectsGallery() {
             <button
               type="button"
               onClick={() => openLightbox(project.id)}
-              className="group relative flex h-full w-full flex-col overflow-hidden border border-white/10 bg-[#111a2e]/50 text-left transition-all duration-300 hover:border-gold/30 hover:-translate-y-1"
+              className="group relative flex h-full w-full flex-col overflow-hidden border border-white/10 bg-[#ffb27d]/50 text-left transition-all duration-300 hover:border-gold/30 hover:-translate-y-1"
             >
               <div className="relative aspect-[4/3] overflow-hidden">
                 <Image
@@ -94,13 +94,13 @@ export function ProjectsGallery() {
                   className="object-cover img-zoom"
                   sizes="(max-width: 640px) 100vw, (max-width: 1280px) 50vw, 33vw"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#111a2e] via-[#111a2e]/10 to-transparent opacity-80" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#ffb27d] via-[#ffb27d]/10 to-transparent opacity-80" />
                 <div className="absolute inset-0 flex items-center justify-center opacity-0 transition-opacity duration-300 group-hover:opacity-100">
-                  <span className="inline-flex h-12 w-12 items-center justify-center rounded-full bg-[#0b1220]/70 border border-white/20 text-cream backdrop-blur-sm">
+                  <span className="inline-flex h-12 w-12 items-center justify-center rounded-full bg-[#ff9e4a]/70 border border-white/20 text-cream backdrop-blur-sm">
                     <ZoomIn className="h-5 w-5" />
                   </span>
                 </div>
-                <span className="absolute top-4 left-4 bg-[#0b1220]/70 backdrop-blur-sm border border-white/10 px-3 py-1.5 text-[10px] font-semibold tracking-[0.18em] uppercase text-gold">
+                <span className="absolute top-4 left-4 bg-[#ff9e4a]/70 backdrop-blur-sm border border-white/10 px-3 py-1.5 text-[10px] font-semibold tracking-[0.18em] uppercase text-gold">
                   {project.category}
                 </span>
               </div>
@@ -120,7 +120,7 @@ export function ProjectsGallery() {
       {/* Lightbox */}
       {current && lightboxIndex !== null && (
         <div
-          className="fixed inset-0 z-[70] flex items-center justify-center bg-[#070b14]/92 backdrop-blur-sm p-4 sm:p-6"
+          className="fixed inset-0 z-[70] flex items-center justify-center bg-[#ff9e4a]/92 backdrop-blur-sm p-4 sm:p-6"
           role="dialog"
           aria-modal="true"
           aria-label={current.title}
@@ -169,8 +169,8 @@ export function ProjectsGallery() {
               </div>
             </div>
 
-            <div className="grid lg:grid-cols-5 border border-white/10 bg-[#0b1220] overflow-hidden">
-              <div className="relative lg:col-span-3 aspect-[4/3] lg:aspect-auto lg:min-h-[560px] bg-[#070b14]">
+            <div className="grid lg:grid-cols-5 border border-white/10 bg-[#ff9e4a] overflow-hidden">
+              <div className="relative lg:col-span-3 aspect-[4/3] lg:aspect-auto lg:min-h-[560px] bg-[#ff9e4a]">
                 <Image
                   src={current.image}
                   alt={current.title}

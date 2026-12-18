@@ -53,7 +53,7 @@ export default async function ContactPage({
 
               <div className="mt-10 space-y-6">
                 <Reveal delay={0.05}>
-                  <div className="flex gap-4 border border-white/10 bg-[#111a2e]/40 p-6">
+                  <div className="flex gap-4 border border-white/10 bg-[#ffb27d]/40 p-6">
                     <div className="flex h-11 w-11 flex-none items-center justify-center border border-gold/25 bg-gold/[0.07] text-gold">
                       <MapPin className="h-5 w-5" />
                     </div>
@@ -77,7 +77,7 @@ export default async function ContactPage({
                 </Reveal>
 
                 <Reveal delay={0.1}>
-                  <div className="flex gap-4 border border-white/10 bg-[#111a2e]/40 p-6">
+                  <div className="flex gap-4 border border-white/10 bg-[#ffb27d]/40 p-6">
                     <div className="flex h-11 w-11 flex-none items-center justify-center border border-gold/25 bg-gold/[0.07] text-gold">
                       <Phone className="h-5 w-5" />
                     </div>
@@ -100,7 +100,7 @@ export default async function ContactPage({
                 </Reveal>
 
                 <Reveal delay={0.15}>
-                  <div className="flex gap-4 border border-white/10 bg-[#111a2e]/40 p-6">
+                  <div className="flex gap-4 border border-white/10 bg-[#ffb27d]/40 p-6">
                     <div className="flex h-11 w-11 flex-none items-center justify-center border border-gold/25 bg-gold/[0.07] text-gold">
                       <Mail className="h-5 w-5" />
                     </div>
@@ -117,7 +117,7 @@ export default async function ContactPage({
                 </Reveal>
 
                 <Reveal delay={0.2}>
-                  <div className="flex gap-4 border border-white/10 bg-[#111a2e]/40 p-6">
+                  <div className="flex gap-4 border border-white/10 bg-[#ffb27d]/40 p-6">
                     <div className="flex h-11 w-11 flex-none items-center justify-center border border-gold/25 bg-gold/[0.07] text-gold">
                       <Clock className="h-5 w-5" />
                     </div>
@@ -161,7 +161,7 @@ export default async function ContactPage({
             {/* Form */}
             <div className="lg:col-span-7">
               <Reveal delay={0.1}>
-                <div className="border border-white/10 bg-[#111a2e]/40 p-7 sm:p-9 lg:p-10">
+                <div className="border border-white/10 bg-[#ffb27d]/40 p-7 sm:p-9 lg:p-10">
                   <p className="text-[11px] font-semibold tracking-[0.25em] uppercase text-gold">Send an Enquiry</p>
                   <h2 className="mt-4 font-display text-[1.9rem] font-medium leading-[1.15] tracking-[-0.02em] text-cream sm:text-3xl">
                     Tell us about your project
@@ -180,7 +180,7 @@ export default async function ContactPage({
       </section>
 
       {/* Map */}
-      <section className="bg-[#0a1020] border-t border-white/5">
+      <section className="bg-[#ff9e4a] border-t border-white/5">
         <div className="mx-auto max-w-[1400px] px-5 sm:px-6 lg:px-8 py-16 sm:py-20">
           <Reveal>
             <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
@@ -205,7 +205,7 @@ export default async function ContactPage({
           </Reveal>
 
           <Reveal delay={0.1}>
-            <div className="mt-10 overflow-hidden border border-white/10 bg-[#111a2e]">
+            <div className="mt-10 overflow-hidden border border-white/10 bg-[#ffb27d]">
               <div className="aspect-[16/9] md:aspect-[21/9] w-full">
                 <iframe
                   title="Noman Brothers office location on Google Maps"

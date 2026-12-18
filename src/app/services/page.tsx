@@ -46,7 +46,7 @@ export default function ServicesPage() {
                 <a
                   key={d.id}
                   href={`#${d.id}`}
-                  className="group flex items-center gap-4 border border-white/10 bg-[#111a2e]/40 p-5 transition-all duration-300 hover:border-gold/30 hover:bg-[#111a2e]/70"
+                  className="group flex items-center gap-4 border border-white/10 bg-[#ffb27d]/40 p-5 transition-all duration-300 hover:border-gold/30 hover:bg-[#ffb27d]/70"
                 >
                   <div className="inline-flex h-11 w-11 flex-none items-center justify-center border border-gold/25 bg-gold/[0.07] text-gold">
                     <Icon className="h-5 w-5" />
@@ -71,7 +71,7 @@ export default function ServicesPage() {
           <section
             key={division.id}
             id={division.id}
-            className={`py-20 sm:py-24 lg:py-28 scroll-mt-24 ${isAlt ? "bg-[#0a1020] border-y border-white/5" : "bg-navy"}`}
+            className={`py-20 sm:py-24 lg:py-28 scroll-mt-24 ${isAlt ? "bg-[#ff9e4a] border-y border-white/5" : "bg-navy"}`}
           >
             <div className="mx-auto max-w-[1400px] px-5 sm:px-6 lg:px-8">
               <Reveal>
@@ -122,7 +122,7 @@ export default function ServicesPage() {
       })}
 
       {/* CTA */}
-      <section className="relative overflow-hidden bg-[#070b14] py-20 sm:py-24">
+      <section className="relative overflow-hidden bg-[#ff9e4a] py-20 sm:py-24">
         <div className="absolute inset-0">
           <Image
             src="https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?q=70&w=1400&auto=format&fit=crop"

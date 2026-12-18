@@ -53,19 +53,19 @@ export function Navbar() {
     <header
       className={`fixed top-0 left-0 right-0 z-50 border-b transition-all duration-300 ${
         scrolled || open
-          ? "bg-[#0b1220]/95 backdrop-blur-md border-white/10 shadow-[0_10px_28px_rgba(0,0,0,0.2)]"
+          ? "bg-[#ff9e4a]/95 backdrop-blur-md border-white/10 shadow-[0_10px_28px_rgba(0,0,0,0.2)]"
           : "bg-transparent border-white/5"
       }`}
     >
       <div className="mx-auto flex h-20 max-w-[1400px] items-center justify-between px-5 sm:px-6 lg:px-8 xl:px-10">
         <Link href="/" className="relative z-10 flex items-center gap-3 group" aria-label="Noman Brothers home">
-          <div className="relative h-11 w-11 sm:h-12 sm:w-12 overflow-hidden rounded-full ring-1 ring-gold/25 bg-[#0b1220]">
+          <div className="relative h-14 w-14 sm:h-16 sm:w-16 overflow-hidden rounded-full ring-1 ring-gold/25 bg-[#1a0b02]">
             <Image
-              src="/logo/nb-logo-official.png"
+              src="/logo/nb-logo.png"
               alt="Noman Brothers logo"
               fill
               className="object-contain p-1.5"
-              sizes="48px"
+              sizes="56px"
               priority
             />
           </div>
@@ -112,7 +112,7 @@ export function Navbar() {
           </a>
           <Link
             href="/contact"
-            className="inline-flex items-center justify-center border border-gold/30 bg-gold px-6 py-3 text-[13px] font-semibold tracking-[0.03em] text-[#0b1220] transition-all duration-300 hover:border-gold-2 hover:bg-gold-2 hover:-translate-y-0.5 hover:shadow-[0_8px_20px_rgba(0,0,0,0.2)]"
+            className="inline-flex items-center justify-center border border-gold/30 bg-gold px-6 py-3 text-[13px] font-semibold tracking-[0.03em] text-[#1a0b02] transition-all duration-300 hover:border-gold-2 hover:bg-gold-2 hover:-translate-y-0.5 hover:shadow-[0_8px_20px_rgba(0,0,0,0.2)]"
           >
             Let&apos;s Talk
           </Link>
@@ -133,7 +133,7 @@ export function Navbar() {
       {/* Mobile nav */}
       <div
         id="mobile-nav"
-        className={`lg:hidden overflow-hidden border-t border-white/10 bg-[#0b1220]/98 backdrop-blur-md transition-all duration-300 ${
+        className={`lg:hidden overflow-hidden border-t border-white/10 bg-[#ff9e4a]/98 backdrop-blur-md transition-all duration-300 ${
           open ? "max-h-[520px]" : "max-h-0 border-transparent"
         }`}
       >

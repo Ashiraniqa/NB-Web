@@ -19,7 +19,7 @@ export function PageHero({
   compact = false,
 }: PageHeroProps) {
   return (
-    <section className="relative overflow-hidden bg-[#070b14] pt-20">
+    <section className="relative overflow-hidden bg-[#ff9e4a] pt-20">
       <div className="absolute inset-0">
         <Image
           src={image}

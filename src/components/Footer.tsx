@@ -13,19 +13,19 @@ function FacebookIcon({ className }: { className?: string }) {
 
 export function Footer() {
   return (
-    <footer className="bg-[#070b14] text-cream border-t border-gold/15">
+    <footer className="bg-[#ff9e4a] text-cream border-t border-gold/15">
       <div className="mx-auto max-w-[1400px] px-5 sm:px-6 lg:px-8 py-16 lg:py-20">
         <div className="grid gap-12 lg:gap-10 md:grid-cols-2 xl:grid-cols-12">
           {/* Brand */}
           <div className="xl:col-span-4">
             <Link href="/" className="inline-flex items-center gap-4 group">
-              <div className="relative h-14 w-14 overflow-hidden rounded-full ring-1 ring-gold/25 bg-[#0b1220]">
+              <div className="relative h-16 w-16 overflow-hidden rounded-full ring-1 ring-gold/25 bg-[#1a0b02]">
                 <Image
-                  src="/logo/nb-logo-official.png"
+                  src="/logo/nb-logo.png"
                   alt="Noman Brothers logo"
                   fill
                   className="object-contain p-2"
-                  sizes="56px"
+                  sizes="64px"
                 />
               </div>
               <div className="leading-none">

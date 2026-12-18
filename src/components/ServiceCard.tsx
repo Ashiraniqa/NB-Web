@@ -14,7 +14,7 @@ export function ServiceCard({
   division?: string;
 }) {
   return (
-    <div className="group flex h-full flex-col overflow-hidden border border-white/10 bg-[#111a2e]/50 transition-all duration-300 hover:border-gold/30 hover:-translate-y-1">
+    <div className="group flex h-full flex-col overflow-hidden border border-white/10 bg-[#ffb27d]/50 transition-all duration-300 hover:border-gold/30 hover:-translate-y-1">
       <div className="relative aspect-[4/3] overflow-hidden">
         <Image
           src={image}
@@ -25,9 +25,9 @@ export function ServiceCard({
           className="object-cover img-zoom"
           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#111a2e]/70 via-transparent to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#ffb27d]/70 via-transparent to-transparent" />
         {division && (
-          <span className="absolute top-4 left-4 bg-[#0b1220]/70 backdrop-blur-sm border border-white/10 px-3 py-1.5 text-[10px] font-semibold tracking-[0.18em] uppercase text-gold">
+          <span className="absolute top-4 left-4 bg-[#ff9e4a]/70 backdrop-blur-sm border border-white/10 px-3 py-1.5 text-[10px] font-semibold tracking-[0.18em] uppercase text-gold">
             {division}
           </span>
         )}
