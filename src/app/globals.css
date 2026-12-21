@@ -7,9 +7,9 @@
   --nb-gold: #1A2A4A;
   --nb-gold-2: #1A2A4A;
   --nb-cream: #28251F;
-  --nb-muted: #777168;
-  --nb-veil: rgba(250, 248, 243, 0.78);
-  --nb-veil-strong: rgba(250, 248, 243, 0.86);
+  --nb-muted: #59554D;
+  --nb-veil: rgba(250, 248, 243, 0.68);
+  --nb-veil-strong: rgba(250, 248, 243, 0.82);
   --background: #FAF8F3;
   --foreground: #28251F;
 }
@@ -46,6 +46,12 @@ body {
 
 .font-display {
   font-family: var(--font-display), ui-serif, Georgia, serif;
+}
+
+.font-signature {
+  font-family: var(--font-signature), "Great Vibes", cursive;
+  font-weight: 400;
+  letter-spacing: 0.01em;
 }
 
 /* One calm, even veil for cinematic photography. */
@@ -102,12 +108,44 @@ body {
   @apply bg-navy-2/70 border border-[#E8E1D5] backdrop-blur-sm;
 }
 
+/* Subtle depth for premium cards. */
+.surface-shadow {
+  box-shadow: 0 1px 2px rgba(40, 37, 31, 0.05), 0 12px 32px -16px rgba(40, 37, 31, 0.18);
+}
+
+/* Smooth lift + shadow on card hover. */
+.card-lift {
+  transition:
+    transform 300ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 300ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 300ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.card-lift:hover {
+  box-shadow: 0 24px 48px -16px rgba(40, 37, 31, 0.25);
+}
+
+/* Hairline accent rule for full-width sections. */
+.section-accent {
+  position: relative;
+}
+
+.section-accent::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #1A2A4A 25%, #1A2A4A 75%, transparent);
+}
+
 /* form controls */
 .field-label {
-  @apply block text-sm font-medium text-[#777168] mb-2;
+  @apply block text-sm font-medium text-[#5F5A52] mb-2;
 }
 .field-input {
-  @apply w-full rounded-none border border-[#E8E1D5] bg-[#FAF8F3] px-4 py-3.5 text-sm text-[#28251F] placeholder:text-[#777168] outline-none transition-all duration-200;
+  @apply w-full rounded-none border border-[#E8E1D5] bg-[#FAF8F3] px-4 py-3.5 text-sm text-[#28251F] placeholder:text-[#5F5A52] outline-none transition-all duration-200;
 }
 .field-input:focus {
   @apply border-[#1A2A4A] ring-1 ring-[#1A2A4A] bg-[#FAF8F3];
@@ -116,12 +154,12 @@ body {
   @apply border-red-400/70 ring-1 ring-red-400/20;
 }
 .field-error {
-  @apply mt-1.5 text-xs text-red-300;
+  @apply mt-1.5 text-xs text-red-600;
 }
 
 /* prose-like article */
 .article-body p {
-  @apply text-[#777168] leading-8 mb-6 text-[17px];
+  @apply text-[#5F5A52] leading-8 mb-6 text-[17px];
 }
 .article-body p:last-child {
   @apply mb-0;
@@ -134,6 +172,51 @@ body {
 .group:hover .img-zoom,
 .group:focus-within .img-zoom {
   transform: scale(1.03);
+}
+
+/* Client logo marquee: seamless horizontal scroll, opposite directions, pause on hover. */
+@keyframes marquee-scroll-left {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes marquee-scroll-right {
+  from {
+    transform: translateX(-50%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.clients-marquee .marquee-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+}
+
+.clients-marquee .marquee-track--forward {
+  animation: marquee-scroll-left 55s linear infinite;
+}
+
+.clients-marquee .marquee-track--reverse {
+  animation: marquee-scroll-right 55s linear infinite;
+}
+
+.clients-marquee:hover .marquee-track--forward,
+.clients-marquee:hover .marquee-track--reverse {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .clients-marquee .marquee-track--forward,
+  .clients-marquee .marquee-track--reverse {
+    animation: none;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

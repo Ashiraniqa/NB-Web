@@ -30,6 +30,7 @@
     { label: "Designing", href: "/designing" },
     { label: "Printing", href: "/printing" },
     { label: "Marketing", href: "/marketing" },
+    { label: "Our Clients", href: "/clients" },
     { label: "Contact", href: "/contact" },
   ],
 } as const;

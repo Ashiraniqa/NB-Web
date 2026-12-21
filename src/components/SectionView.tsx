@@ -21,7 +21,7 @@ export function SectionView({ section }: { section: ServiceSection }) {
           <section
             key={category.id}
             id={category.id}
-            className="scroll-mt-24 py-14 sm:py-16 lg:py-20 border-y border-[#E8E1D5]"
+            className="scroll-mt-24 py-14 sm:py-16 lg:py-20 border-y border-[#E8E1D5] section-accent"
           >
             <div className="mx-auto max-w-[1400px] px-5 sm:px-6 lg:px-8">
               <Reveal>

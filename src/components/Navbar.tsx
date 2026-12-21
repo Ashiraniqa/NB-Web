@@ -3,7 +3,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Menu, X, Phone } from "lucide-react";
 import { site } from "@/lib/site";
 
@@ -40,8 +40,12 @@ export function Navbar() {
   }, [open]);
 
   // close menu on route change
+  const prevPathname = useRef(pathname);
   useEffect(() => {
-    setOpen(false);
+    if (prevPathname.current !== pathname) {
+      prevPathname.current = pathname;
+      setOpen(false);
+    }
   }, [pathname]);
 
   const isActive = (href: string) => {
@@ -53,13 +57,13 @@ export function Navbar() {
     <header
       className={`fixed top-0 left-0 right-0 z-50 border-b transition-all duration-300 ${
         scrolled || open
-          ? "bg-[#FAF8F3]/95 backdrop-blur-md border-[#E8E1D5] shadow-[0_10px_28px_rgba(0,0,0,0.2)]"
-          : "bg-transparent border-[#E8E1D5]"
+          ? "bg-white/96 backdrop-blur-md border-[#E8E1D5] shadow-[0_8px_24px_rgba(15,35,66,0.10)]"
+          : "bg-white/95 backdrop-blur-md border-[#E8E1D5]/80 shadow-[0_2px_10px_rgba(15,35,66,0.05)]"
       }`}
     >
       <div className="mx-auto flex h-20 max-w-[1400px] items-center justify-between px-5 sm:px-6 lg:px-8 xl:px-10">
-        <Link href="/" className="relative z-10 flex items-center gap-3 group" aria-label="Noman Brothers home">
-          <div className="relative h-14 w-14 sm:h-16 sm:w-16 overflow-hidden rounded-full ring-1 ring-[#1A2A4A]/40 bg-[#F1EBDD]">
+        <Link href="/" className="relative z-10 flex items-center gap-4 group" aria-label="Noman Brothers home">
+          <div className="relative h-14 w-14 sm:h-16 sm:w-16 overflow-hidden rounded-full ring-1 ring-[#0F2342]/25 bg-[#F1EBDD]">
             <Image
               src="/logo/nb-logo-official.png"
               alt="Noman Brothers logo"
@@ -69,12 +73,12 @@ export function Navbar() {
               priority
             />
           </div>
-          <div className="hidden sm:block leading-none">
-            <span className="block font-display text-[22px] tracking-wide text-[#28251F]">
+          <div className="leading-none inline-flex flex-col items-stretch min-w-max">
+            <span className="block font-signature text-[34px] leading-none text-[#0F2342] sm:text-[40px] lg:text-[44px]">
               Noman Brothers
             </span>
-            <span className="mt-1 block text-[9px] font-semibold tracking-[0.28em] text-[#1A2A4A] uppercase">
-              Designing <span className="text-[#1A2A4A]">|</span> Printing <span className="text-[#1A2A4A]">|</span> Marketing
+            <span className="mt-2 block text-center text-[7.5px] font-semibold tracking-[0.24em] text-[#0F2342] uppercase whitespace-nowrap sm:text-[8.5px] lg:text-[9px]">
+              Designing <span className="text-[#D99B26]">|</span> Printing <span className="text-[#D99B26]">|</span> Marketing
             </span>
           </div>
         </Link>
@@ -87,14 +91,14 @@ export function Navbar() {
               <Link
                 key={item.href}
                 href={item.href}
-                className={`relative py-2.5 text-[13px] font-medium tracking-[0.03em] transition-colors duration-200 ${
-                  active ? "text-[#1A2A4A]" : "text-[#777168] hover:text-[#28251F]"
+                className={`group relative py-2.5 text-[13px] font-medium tracking-[0.03em] transition-colors duration-200 ${
+                  active ? "text-[#0F2342]" : "text-[#59554D] hover:text-[#0F2342]"
                 }`}
               >
                 {item.label}
                 <span
-                  className={`absolute left-0 -bottom-0.5 h-px bg-[#1A2A4A] transition-all duration-300 ${
-                    active ? "w-full" : "w-0"
+                  className={`absolute left-0 -bottom-0.5 h-[2px] bg-[#D99B26] transition-all duration-300 ease-out ${
+                    active ? "w-full" : "w-0 group-hover:w-full"
                   }`}
                 />
               </Link>
@@ -105,14 +109,14 @@ export function Navbar() {
         <div className="hidden lg:flex items-center gap-5">
           <a
             href={`tel:${site.phoneTel[2]}`}
-            className="hidden xl:inline-flex items-center gap-2 text-[13px] tracking-[0.02em] text-[#777168] hover:text-[#1A2A4A] transition-colors"
+            className="hidden xl:inline-flex items-center gap-2 text-[13px] tracking-[0.02em] text-[#59554D] hover:text-[#0F2342] transition-colors"
           >
-            <Phone className="h-4 w-4 text-[#1A2A4A]" />
+            <Phone className="h-4 w-4 text-[#D99B26]" />
             <span>{site.phoneDisplay[2]}</span>
           </a>
           <Link
             href="/contact"
-            className="inline-flex items-center justify-center border border-[#1A2A4A] bg-[#1A2A4A] px-6 py-3 text-[13px] font-semibold tracking-[0.03em] text-white transition-all duration-300 hover:border-[#1A2A4A] hover:bg-[#1A2A4A] hover:-translate-y-0.5 hover:shadow-[0_8px_20px_rgba(0,0,0,0.2)]"
+            className="inline-flex items-center justify-center border border-[#0F2342] bg-[#0F2342] px-6 py-3 text-[13px] font-semibold tracking-[0.03em] text-white transition-all duration-300 hover:bg-[#16345C] hover:-translate-y-0.5 hover:shadow-[0_8px_20px_rgba(15,35,66,0.22)]"
           >
             Let&apos;s Talk
           </Link>
@@ -120,7 +124,7 @@ export function Navbar() {
 
         <button
           type="button"
-          className="lg:hidden relative z-10 inline-flex h-11 w-11 items-center justify-center text-[#28251F] hover:text-[#1A2A4A] transition-colors"
+          className="lg:hidden relative z-10 inline-flex h-11 w-11 items-center justify-center text-[#28251F] hover:text-[#0F2342] transition-colors"
           aria-label={open ? "Close menu" : "Open menu"}
           aria-expanded={open}
           aria-controls="mobile-nav"
@@ -145,12 +149,12 @@ export function Navbar() {
                 key={item.href}
                 href={item.href}
                 className={`py-3.5 text-[15px] font-medium border-b border-[#E8E1D5] last:border-b-0 transition-colors ${
-                  active ? "text-[#1A2A4A]" : "text-[#777168] hover:text-[#1A2A4A]"
+                  active ? "text-[#0F2342]" : "text-[#59554D] hover:text-[#0F2342]"
                 }`}
               >
                 <span className="flex items-center justify-between">
                   {item.label}
-                  {active && <span className="h-1.5 w-1.5 rounded-full bg-[#1A2A4A]" />}
+                  {active && <span className="h-1.5 w-1.5 rounded-full bg-[#D99B26]" />}
                 </span>
               </Link>
             );
@@ -158,9 +162,9 @@ export function Navbar() {
           <div className="pt-5 flex flex-col gap-3">
             <a
               href={`tel:${site.phoneTel[2]}`}
-              className="inline-flex items-center gap-2 text-sm text-[#777168]"
+              className="inline-flex items-center gap-2 text-sm text-[#59554D]"
             >
-              <Phone className="h-4 w-4 text-[#1A2A4A]" />
+              <Phone className="h-4 w-4 text-[#D99B26]" />
               {site.phoneDisplay[2]}
             </a>
             <Link href="/contact" className="btn-gold w-full justify-center">
@@ -172,3 +176,5 @@ export function Navbar() {
     </header>
   );
 }
+
+

@@ -108,7 +108,7 @@ export function ContactForm({
           <CheckCircle2 className="h-7 w-7" />
         </div>
         <h3 className="mt-5 font-display text-3xl text-[#28251F]">Enquiry Received</h3>
-        <p className="mt-3 text-[15px] leading-7 text-[#777168] max-w-md mx-auto">
+        <p className="mt-3 text-[15px] leading-7 text-[#59554D] max-w-md mx-auto">
           Thank you for contacting Noman Brothers. We have received your message and will
           get back to you as soon as possible.
         </p>
@@ -193,11 +193,11 @@ export function ContactForm({
             required
             value={data.service}
             onChange={onChange}
-            className={`field-input ${errors.service ? "error" : ""} ${!data.service ? "text-white/35" : ""}`}
+            className={`field-input ${errors.service ? "error" : ""} ${!data.service ? "text-[#6B665D]" : "text-[#28251F]"}`}
           >
-            <option value="" className="bg-[#F1EBDD] text-white">Select a service</option>
+            <option value="" className="bg-[#FAF8F3] text-[#28251F]">Select a service</option>
             {serviceOptions.map((s) => (
-              <option key={s} value={s} className="bg-[#F1EBDD] text-white">
+              <option key={s} value={s} className="bg-[#FAF8F3] text-[#28251F]">
                 {s}
               </option>
             ))}
@@ -222,7 +222,7 @@ export function ContactForm({
       </div>
 
       {status === "error" && serverError && (
-        <div className="flex items-start gap-3 border border-red-400/20 bg-red-400/[0.07] px-4 py-3 text-sm text-red-200">
+        <div className="flex items-start gap-3 border border-red-500/30 bg-red-50 px-4 py-3 text-sm text-red-700">
           <AlertCircle className="mt-0.5 h-4 w-4 flex-none" />
           <p>{serverError}</p>
         </div>
@@ -246,7 +246,7 @@ export function ContactForm({
         )}
       </button>
 
-      <p className="text-xs leading-6 text-[#777168]">
+      <p className="text-xs leading-6 text-[#59554D]">
         By submitting this form, you agree to be contacted by Noman Brothers regarding your enquiry.
       </p>
     </form>

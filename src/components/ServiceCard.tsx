@@ -14,7 +14,7 @@ export function ServiceCard({
   division?: string;
 }) {
   return (
-    <div className="group flex h-full flex-col overflow-hidden border border-[#E8E1D5] bg-[#F1EBDD] transition-all duration-300 hover:border-[#1A2A4A] hover:-translate-y-1">
+    <div className="group surface-shadow flex h-full flex-col overflow-hidden border border-[#E8E1D5] bg-[#F1EBDD] transition-all duration-300 hover:border-[#1A2A4A] hover:-translate-y-1">
       <div className="relative aspect-[4/3] overflow-hidden">
         <Image
           src={image}
@@ -36,7 +36,7 @@ export function ServiceCard({
         <h3 className="font-display text-2xl text-[#28251F] group-hover:text-[#1A2A4A] transition-colors">
           {title}
         </h3>
-        <p className="mt-3 text-sm leading-7 text-[#777168] flex-1">{description}</p>
+        <p className="mt-3 text-sm leading-7 text-[#59554D] flex-1">{description}</p>
         <Link
           href={`/contact?service=${encodeURIComponent(title)}`}
           className="mt-5 inline-flex items-center gap-2 text-[13px] font-semibold text-[#1A2A4A] hover:text-[#1A2A4A] transition-colors"
