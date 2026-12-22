@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import {
@@ -64,9 +64,9 @@ const trustItems = [
 export default function Home() {
   return (
     <main className="flex-1">
-      ﻿      {/* ==================== HERO ==================== */}
+            {/* ==================== HERO ==================== */}
       <section className="relative overflow-hidden bg-[#0F2342] pt-20">
-        <div className="mx-auto grid min-h-[calc(100svh-5rem)] max-w-[1600px] lg:grid-cols-[1fr_1fr]">
+        <div className="mx-auto grid max-w-[1600px] lg:min-h-[calc(100svh-5rem)] lg:grid-cols-[1fr_1fr]">
           {/* Left: copy on deep navy */}
           <div className="relative flex items-center bg-[#0F2342]">
             <div className="absolute inset-0 opacity-[0.05]" style={{ backgroundImage: "radial-gradient(circle at 1px 1px, #FFFFFF 1px, transparent 0)", backgroundSize: "28px 28px" }} />
@@ -81,7 +81,7 @@ export default function Home() {
               </Reveal>
 
               <Reveal delay={0.12}>
-                <h1 className="mt-8 font-display text-[2.8rem] font-medium leading-[1.06] tracking-[-0.02em] text-white sm:text-5xl sm:leading-[1.04] lg:text-[3.5rem] xl:text-[4.5rem]">
+                <h1 className="mt-8 font-display text-[2.35rem] font-medium leading-[1.08] tracking-[-0.02em] text-white min-[400px]:text-[2.8rem] sm:text-5xl sm:leading-[1.04] lg:text-[3.5rem] xl:text-[4.5rem]">
                   <span className="block text-white">Complete Printing</span>
                   <span className="block mt-2 text-[#D99B26] font-signature not-italic text-[1.15em] leading-[1.1]">Solutions for</span>
                   <span className="block mt-1 text-white">Your Business.</span>
@@ -234,7 +234,7 @@ export default function Home() {
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#F1EBDD]/55 via-transparent to-transparent" />
                 </div>
-                <div className="absolute -top-4 -left-4 h-24 w-24 border-l border-t border-[#1A2A4A]/40" />
+                <div className="absolute -top-3 -left-2 h-20 w-20 border-l border-t border-[#1A2A4A]/40 sm:-top-4 sm:-left-4 sm:h-24 sm:w-24" />
               </div>
             </Reveal>
 
@@ -446,9 +446,9 @@ export default function Home() {
                   />
                   <div className="absolute inset-0 bg-gradient-to-tr from-[#F1EBDD]/50 to-transparent" />
                 </div>
-                <div className="absolute -bottom-5 -left-4 sm:-left-6 bg-[#F1EBDD] border border-[#E8E1D5] p-6 sm:p-7 shadow-xl max-w-[280px]">
-                  <p className="font-display text-2xl text-[#28251F] leading-snug">
-                    “Your idea, <span className="text-[#1A2A4A] font-signature not-italic">beautifully</span> brought to life.”
+                <div className="absolute -bottom-5 left-3 sm:-left-6 bg-[#F1EBDD] border border-[#E8E1D5] p-5 sm:p-7 shadow-xl max-w-[260px] sm:max-w-[280px]">
+                  <p className="font-display text-xl sm:text-2xl text-[#28251F] leading-snug">
+                    "Your idea, <span className="text-[#1A2A4A] font-signature not-italic">beautifully</span> brought to life."
                   </p>
                   <p className="mt-3 text-xs tracking-[0.18em] uppercase text-[#59554D]">Noman Brothers</p>
                 </div>

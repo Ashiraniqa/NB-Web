@@ -1,4 +1,4 @@
-﻿import { clients } from "@/lib/clients";
+import { clients } from "@/lib/clients";
 import { ClientLogo } from "./ClientLogo";
 
 function ClientMarqueeRow({ reverse = false }: { reverse?: boolean }) {

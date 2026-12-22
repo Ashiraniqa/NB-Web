@@ -1,4 +1,4 @@
-﻿import Image from "next/image";
+import Image from "next/image";
 import type { ReactNode } from "react";
 
 type PageHeroProps = {
@@ -45,7 +45,7 @@ export function PageHero({
           <p className={`section-kicker ${align === "center" ? "justify-center" : ""}`}>
             {eyebrow}
           </p>
-          <h1 className="mt-6 font-display text-[3rem] font-medium leading-[1.05] tracking-[-0.03em] text-[#28251F] sm:text-5xl sm:leading-[1.04] lg:text-[4.5rem] lg:leading-[1.04] xl:text-[5rem] text-balance">
+          <h1 className="mt-6 font-display text-[2.4rem] font-medium leading-[1.06] tracking-[-0.03em] text-[#28251F] min-[400px]:text-[3rem] sm:text-5xl sm:leading-[1.04] lg:text-[4.5rem] lg:leading-[1.04] xl:text-[5rem] text-balance">
             {title}
           </h1>
           <p className="mt-7 max-w-2xl text-base leading-8 text-[#3F3B35] sm:text-[17px] sm:leading-8 text-pretty drop-shadow-[0_1px_1px_rgba(250,248,243,0.6)]">

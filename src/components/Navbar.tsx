@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import Link from "next/link";
 import Image from "next/image";
@@ -62,22 +62,22 @@ export function Navbar() {
       }`}
     >
       <div className="mx-auto flex h-20 max-w-[1400px] items-center justify-between px-5 sm:px-6 lg:px-8 xl:px-10">
-        <Link href="/" className="relative z-10 flex items-center gap-4 group" aria-label="Noman Brothers home">
-          <div className="relative h-14 w-14 sm:h-16 sm:w-16 overflow-hidden rounded-full ring-1 ring-[#0F2342]/25 bg-[#F1EBDD]">
+        <Link href="/" className="relative z-10 flex min-w-0 items-center gap-3 sm:gap-4 group" aria-label="Noman Brothers home">
+          <div className="relative h-12 w-12 shrink-0 overflow-hidden rounded-full ring-1 ring-[#0F2342]/25 bg-[#F1EBDD] sm:h-14 sm:w-14 lg:h-16 lg:w-16">
             <Image
               src="/logo/nb-logo-official.png"
               alt="Noman Brothers logo"
               fill
               className="object-contain p-1.5"
-              sizes="56px"
+              sizes="(max-width: 640px) 48px, (max-width: 1024px) 56px, 64px"
               priority
             />
           </div>
-          <div className="leading-none inline-flex flex-col items-stretch min-w-max">
-            <span className="block font-signature text-[34px] leading-none text-[#0F2342] sm:text-[40px] lg:text-[44px]">
+          <div className="min-w-0 leading-none inline-flex flex-col items-stretch">
+            <span className="block font-signature text-[28px] leading-none text-[#0F2342] min-[400px]:text-[34px] sm:text-[40px] lg:text-[44px]">
               Noman Brothers
             </span>
-            <span className="mt-2 block text-center text-[7.5px] font-semibold tracking-[0.24em] text-[#0F2342] uppercase whitespace-nowrap sm:text-[8.5px] lg:text-[9px]">
+            <span className="mt-1.5 block text-center text-[6px] font-semibold tracking-[0.14em] text-[#0F2342] uppercase whitespace-nowrap min-[400px]:text-[7px] min-[400px]:tracking-[0.2em] sm:mt-2 sm:text-[8.5px] sm:tracking-[0.24em] lg:text-[9px]">
               Designing <span className="text-[#D99B26]">|</span> Printing <span className="text-[#D99B26]">|</span> Marketing
             </span>
           </div>
@@ -137,8 +137,8 @@ export function Navbar() {
       {/* Mobile nav */}
       <div
         id="mobile-nav"
-        className={`lg:hidden overflow-hidden border-t border-[#E8E1D5] bg-[#FAF8F3]/98 backdrop-blur-md transition-all duration-300 ${
-          open ? "max-h-[520px]" : "max-h-0 border-transparent"
+        className={`lg:hidden border-t border-[#E8E1D5] bg-[#FAF8F3]/98 backdrop-blur-md transition-all duration-300 ${
+          open ? "max-h-[70vh] overflow-y-auto" : "max-h-0 overflow-hidden border-transparent"
         }`}
       >
         <nav className="mx-auto max-w-[1400px] px-5 sm:px-6 py-5 flex flex-col" aria-label="Mobile navigation">

@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import { useEffect, useRef, useState, type ReactNode } from "react";
 
@@ -14,8 +14,10 @@ export function Reveal({
   className?: string;
 }) {
   const ref = useRef<HTMLDivElement | null>(null);
-  const [visible, setVisible] = useState(false);
+  // Start visible so SSR/first paint always shows content (prevents blank screen on slow/failed JS).
+  const [visible, setVisible] = useState(true);
   const [reduce, setReduce] = useState(false);
+  const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
     const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -26,6 +28,11 @@ export function Reveal({
   }, []);
 
   useEffect(() => {
+    setMounted(true);
+  }, []);
+
+  useEffect(() => {
+    if (!mounted) return;
     if (reduce) {
       setVisible(true);
       return;
@@ -36,6 +43,17 @@ export function Reveal({
       setVisible(true);
       return;
     }
+
+    // Only animate elements that are not already in view.
+    const rect = el.getBoundingClientRect();
+    const inView = rect.top < window.innerHeight && rect.bottom > 0;
+    if (inView) {
+      setVisible(true);
+      return;
+    }
+
+    // Element is below the fold: hide it, then reveal on scroll.
+    setVisible(false);
     const io = new IntersectionObserver(
       (entries) => {
         if (entries.some((e) => e.isIntersecting)) {
@@ -47,9 +65,19 @@ export function Reveal({
     );
     io.observe(el);
     return () => io.disconnect();
-  }, [reduce]);
+  }, [mounted, reduce]);
 
-  if (reduce) return <div className={className}>{children}</div>;
+  // Reduced motion: render plain content with no animation styles.
+  if (mounted && reduce) return <div className={className}>{children}</div>;
+
+  // Before mount (SSR + hydration), render fully visible to avoid a blank screen.
+  if (!mounted) {
+    return (
+      <div ref={ref} className={className}>
+        {children}
+      </div>
+    );
+  }
 
   return (
     <div

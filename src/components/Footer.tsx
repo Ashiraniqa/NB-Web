@@ -1,4 +1,4 @@
-﻿import Link from "next/link";
+import Link from "next/link";
 import Image from "next/image";
 import { Mail, MapPin, Phone, Clock, ArrowUpRight } from "lucide-react";
 import { site } from "@/lib/site";

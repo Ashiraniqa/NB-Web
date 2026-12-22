@@ -1,4 +1,4 @@
-﻿export const site = {
+export const site = {
   name: "Noman Brothers",
   shortName: "NB",
   tagline: "Designing | Printing | Marketing",

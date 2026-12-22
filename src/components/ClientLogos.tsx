@@ -1,4 +1,4 @@
-﻿import Image from "next/image";
+import Image from "next/image";
 import { Reveal } from "@/components/Reveal";
 
 export type ClientItem = {
