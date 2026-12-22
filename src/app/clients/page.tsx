@@ -63,7 +63,7 @@ export default function ClientsPage() {
               <Reveal key={client.name} delay={0.04 * (index % 10)} className="h-full">
                 <div className="group surface-shadow relative flex h-full min-h-[170px] items-center justify-center border border-[#E8E1D5] bg-[#FAF8F3] p-6 transition-all duration-300 hover:border-[#1A2A4A] hover:-translate-y-1 sm:p-7">
                   <div className="absolute top-0 left-0 h-px w-0 bg-[#1A2A4A] transition-all duration-500 group-hover:w-full" />
-                  <ClientLogo name={client.name} logo={client.logo} className="h-28 w-full sm:h-32 lg:h-36" />
+                  <ClientLogo name={client.name} logo={client.logo} logoClassName={client.logoClassName} className="h-28 w-full sm:h-32 lg:h-36" />
                 </div>
               </Reveal>
             ))}

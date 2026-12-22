@@ -137,18 +137,20 @@ export default function Home() {
           </div>
 
           {/* Right: image */}
-          <div className="relative min-h-[60vh] sm:min-h-[65vh] lg:min-h-full bg-[#0F2342]">
+          <div className="relative min-h-[60vh] sm:min-h-[65vh] lg:min-h-full bg-[#0F2342] flex items-center justify-center p-6 sm:p-10">
             <Image
-              src="/images/home-hero.jpg"
-              alt="Noman Brothers printing and branding showcase"
-              fill
+              src="/images/printing-2.webp"
+              alt="Professional printing services by Noman Brothers"
+              width={260}
+              height={280}
               priority
               fetchPriority="high"
-              className="object-cover object-center"
-              sizes="(max-width: 1024px) 100vw, 50vw"
+              quality={100}
+              className="h-auto w-full max-w-[420px] object-contain drop-shadow-[0_18px_40px_rgba(0,0,0,0.35)]"
+              sizes="(max-width: 1024px) 80vw, 420px"
             />
-            <div className="absolute inset-0 bg-gradient-to-r from-[#0F2342]/70 via-[#0F2342]/20 to-transparent lg:from-[#0F2342]/55 lg:via-[#0F2342]/10" />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#0F2342]/35 via-transparent to-transparent" />
+            <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#0F2342]/35 via-transparent to-transparent lg:from-[#0F2342]/20" />
+            <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0F2342]/20 via-transparent to-transparent" />
             <div className="absolute bottom-6 left-6 sm:bottom-8 sm:left-8">
               <div className="inline-flex items-center gap-3 rounded-sm border border-white/20 bg-white/10 px-4 py-3 backdrop-blur-md shadow-[0_8px_24px_rgba(0,0,0,0.18)]">
                 <span className="inline-block h-2 w-2 rounded-full bg-[#D99B26]" />

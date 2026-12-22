@@ -11,6 +11,7 @@ function ClientMarqueeRow({ reverse = false }: { reverse?: boolean }) {
           key={`${client.name}-${index}`}
           name={client.name}
           logo={client.logo}
+          logoClassName={client.logoClassName}
           className="h-24 w-48 shrink-0 rounded-sm border border-[#E8E1D5] bg-[#FAF8F3] sm:h-28 sm:w-56"
         />
       ))}

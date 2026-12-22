@@ -91,7 +91,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${display.variable} ${body.variable} ${signature.variable} h-full`}>
+    <html lang="en" className={`${display.variable} ${body.variable} ${signature.variable} min-h-full`}>
       <body className="min-h-full flex flex-col bg-navy text-[#28251F] antialiased">
         <Navbar />
         <div className="flex-1 flex flex-col">{children}</div>

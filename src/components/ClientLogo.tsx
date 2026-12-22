@@ -4,6 +4,7 @@ type ClientLogoProps = {
   name: string;
   logo?: string;
   className?: string;
+  logoClassName?: string;
 };
 
 function initials(name: string) {
@@ -15,7 +16,7 @@ function initials(name: string) {
   return letters.join("");
 }
 
-export function ClientLogo({ name, logo, className = "" }: ClientLogoProps) {
+export function ClientLogo({ name, logo, className = "", logoClassName = "" }: ClientLogoProps) {
   if (!logo) {
     return (
       <div
@@ -32,7 +33,7 @@ export function ClientLogo({ name, logo, className = "" }: ClientLogoProps) {
 
   return (
     <div className={`relative flex items-center justify-center ${className}`} aria-label={name} title={name}>
-      <div className="relative h-[82%] w-[88%]">
+      <div className={logoClassName ? `relative ${logoClassName}` : "relative h-[82%] w-[88%]"}>
         <Image
           src={logo}
           alt={name}

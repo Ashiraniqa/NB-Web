@@ -4,6 +4,7 @@ import { Reveal } from "@/components/Reveal";
 export type ClientItem = {
   name: string;
   logo?: string;
+  logoClassName?: string;
 };
 
 function initials(name: string) {
@@ -33,7 +34,7 @@ export function ClientLogos({ clients }: { clients: ClientItem[] }) {
               <div className="absolute top-0 left-0 h-px w-0 bg-[#1A2A4A] transition-all duration-500 group-hover:w-full" />
               {client.logo ? (
                 <div className="relative flex h-28 w-full items-center justify-center sm:h-32">
-                  <div className="relative h-[82%] w-[88%]">
+                  <div className={client.logoClassName ? `relative ${client.logoClassName}` : "relative h-[82%] w-[88%]"}>
                     <Image
                       src={client.logo}
                       alt={`${client.name} logo`}
