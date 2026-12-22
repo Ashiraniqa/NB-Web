@@ -19,32 +19,29 @@ export function ClientLogo({ name, logo, className = "" }: ClientLogoProps) {
   if (!logo) {
     return (
       <div
-        className={`flex items-center justify-center border border-[#D6CEBF] bg-[#FAF8F3] px-4 ${className}`}
+        className={`flex items-center justify-center ${className}`}
         aria-label={name}
         title={name}
       >
-        <div className="text-center">
-          <p className="font-display text-[13px] font-medium leading-tight tracking-[0.08em] text-[#1A2A4A] uppercase">
-            {name}
-          </p>
-          <p className="mt-1 text-[9px] tracking-[0.28em] uppercase text-[#6A665E]">
-            {initials(name)}
-          </p>
-        </div>
+        <span className="font-display text-sm font-semibold tracking-[0.18em] text-[#1A2A4A] uppercase text-center leading-snug px-4">
+          {initials(name)}
+        </span>
       </div>
     );
   }
 
   return (
-    <div className={`relative overflow-hidden ${className}`}>
-      <Image
-        src={logo}
-        alt={name}
-        fill
-        unoptimized={logo.endsWith(".svg") || logo.endsWith(".gif")}
-        className="object-contain img-zoom"
-        sizes="160px"
-      />
+    <div className={`relative flex items-center justify-center ${className}`} aria-label={name} title={name}>
+      <div className="relative h-[82%] w-[88%]">
+        <Image
+          src={logo}
+          alt={name}
+          fill
+          unoptimized={logo.endsWith(".svg") || logo.endsWith(".gif") || logo.endsWith(".png") || logo.endsWith(".webp")}
+          className="object-contain"
+          sizes="(max-width: 640px) 40vw, 180px"
+        />
+      </div>
     </div>
   );
 }

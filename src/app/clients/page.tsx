@@ -58,24 +58,12 @@ export default function ClientsPage() {
             </div>
           </Reveal>
 
-          <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-14 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
             {clients.map((client, index) => (
-              <Reveal key={client.name} delay={0.1 * (index % 3)} className="h-full">
-                <div className="group surface-shadow relative flex h-full flex-col border border-[#E8E1D5] bg-[#F1EBDD] p-7 transition-all duration-300 hover:border-[#1A2A4A] hover:-translate-y-1">
+              <Reveal key={client.name} delay={0.04 * (index % 10)} className="h-full">
+                <div className="group surface-shadow relative flex h-full min-h-[170px] items-center justify-center border border-[#E8E1D5] bg-[#FAF8F3] p-6 transition-all duration-300 hover:border-[#1A2A4A] hover:-translate-y-1 sm:p-7">
                   <div className="absolute top-0 left-0 h-px w-0 bg-[#1A2A4A] transition-all duration-500 group-hover:w-full" />
-                  <ClientLogo name={client.name} logo={client.logo} className="h-16 w-full" />
-                  <h3 className="mt-5 font-display text-2xl text-[#28251F] group-hover:text-[#1A2A4A] transition-colors">
-                    {client.name}
-                  </h3>
-                  {client.contact ? (
-                    <p className="mt-4 text-sm leading-7 text-[#59554D] whitespace-pre-line">
-                      {client.contact}
-                    </p>
-                  ) : (
-                    <p className="mt-4 text-sm leading-7 text-[#59554D]">
-                      Trusted client partner.
-                    </p>
-                  )}
+                  <ClientLogo name={client.name} logo={client.logo} className="h-28 w-full sm:h-32 lg:h-36" />
                 </div>
               </Reveal>
             ))}

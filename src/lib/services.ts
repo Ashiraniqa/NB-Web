@@ -156,7 +156,7 @@ export const sections: ServiceSection[] = [
             description:
               "UV DTF prints with striking finishes on garments and promotional items.",
             image:
-              "https://images.unsplash.com/photo-1611532736597-de2d4265fba3?q=80&w=1200&auto=format&fit=crop",
+              "/images/uv-dtf.jpg",
           },
           {
             title: "Vinyl",
@@ -170,7 +170,7 @@ export const sections: ServiceSection[] = [
             description:
               "Panaflex prints for precise, high-quality results on selected materials.",
             image:
-              "https://images.unsplash.com/photo-1554224155-6726b3ff858f?q=80&w=1200&auto=format&fit=crop",
+              "/images/panaflex.jpg",
           },
         ],
       },
@@ -208,7 +208,7 @@ export const sections: ServiceSection[] = [
             description:
               "Creative short-form content ideas and visuals tailored for TikTok's fast-moving audience.",
             image:
-              "https://images.unsplash.com/photo-1611162616475-46b635cb6868?q=80&w=1200&auto=format&fit=crop",
+              "/images/tiktok.avif",
           },
           {
             title: "Posts",
@@ -222,7 +222,7 @@ export const sections: ServiceSection[] = [
             description:
               "Eye-catching reel creatives designed to boost reach and bring your brand to life in motion.",
             image:
-              "https://images.unsplash.com/photo-1536240478700-b869070f9279?q=80&w=1200&auto=format&fit=crop",
+              "/images/reels.avif",
           },
         ],
       },

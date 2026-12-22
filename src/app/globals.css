@@ -197,6 +197,7 @@ body {
   display: flex;
   width: max-content;
   will-change: transform;
+  gap: 0.75rem;
 }
 
 .clients-marquee .marquee-track--forward {

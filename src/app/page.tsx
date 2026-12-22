@@ -139,8 +139,8 @@ export default function Home() {
           {/* Right: image */}
           <div className="relative min-h-[56vh] lg:min-h-full bg-[#0F2342]">
             <Image
-              src="/images/printers.jpg"
-              alt="Modern industrial offset printing press in action at Noman Brothers"
+              src="/images/printing-hero.jpg"
+              alt="Professional printing services by Noman Brothers"
               fill
               priority
               fetchPriority="high"
@@ -247,7 +247,7 @@ export default function Home() {
                 </h2>
                 <p className="mt-6 max-w-xl text-base leading-8 text-[#59554D]">
                   Based in Karachi, Noman Brothers helps businesses look professional with
-                  thoughtful design, quality printing, and practical marketing supportâ€”all
+                  thoughtful design, quality printing, and practical marketing support—all
                   delivered with care and reliable service.
                 </p>
 
@@ -288,7 +288,7 @@ export default function Home() {
                 <span className="gold-accent font-signature not-italic">One complete solution.</span>
               </h2>
               <p className="mt-6 text-base leading-8 text-[#59554D]">
-                Everything your business needs to look its bestâ€”designed, printed, and
+                Everything your business needs to look its best—designed, printed, and
                 promoted with a consistent standard of quality.
               </p>
             </div>
@@ -407,8 +407,8 @@ export default function Home() {
                   <span className="gold-accent font-signature not-italic">Service you can trust.</span>
                 </h2>
                 <p className="mt-6 text-base leading-8 text-[#59554D] max-w-xl">
-                  We know how much your brand matters. Thatâ€™s why we focus on the
-                  detailsâ€”from the first design concept to the final printed pieceâ€”so
+                  We know how much your brand matters. That’s why we focus on the
+                  details—from the first design concept to the final printed piece—so
                   your business always makes the right impression.
                 </p>
 
@@ -448,7 +448,7 @@ export default function Home() {
                 </div>
                 <div className="absolute -bottom-5 -left-4 sm:-left-6 bg-[#F1EBDD] border border-[#E8E1D5] p-6 sm:p-7 shadow-xl max-w-[280px]">
                   <p className="font-display text-2xl text-[#28251F] leading-snug">
-                    â€œYour idea, <span className="text-[#1A2A4A] italic">beautifully</span> brought to life.â€
+                    “Your idea, <span className="text-[#1A2A4A] font-signature not-italic">beautifully</span> brought to life.”
                   </p>
                   <p className="mt-3 text-xs tracking-[0.18em] uppercase text-[#59554D]">Noman Brothers</p>
                 </div>
@@ -482,7 +482,7 @@ export default function Home() {
                 <span className="gold-accent font-signature not-italic">ideas to life?</span>
               </h2>
               <p className="mt-6 text-base leading-8 text-[#59554D]">
-                Tell us what you needâ€”design, printing, marketing, or a complete package.
+                Tell us what you need—design, printing, marketing, or a complete package.
                 We&apos;ll help you find the right solution for your business.
               </p>
             </div>

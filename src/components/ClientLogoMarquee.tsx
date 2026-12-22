@@ -1,4 +1,4 @@
-import { clients } from "@/lib/clients";
+﻿import { clients } from "@/lib/clients";
 import { ClientLogo } from "./ClientLogo";
 
 function ClientMarqueeRow({ reverse = false }: { reverse?: boolean }) {
@@ -11,7 +11,7 @@ function ClientMarqueeRow({ reverse = false }: { reverse?: boolean }) {
           key={`${client.name}-${index}`}
           name={client.name}
           logo={client.logo}
-          className="h-16 w-40 shrink-0 sm:w-44"
+          className="h-24 w-48 shrink-0 rounded-sm border border-[#E8E1D5] bg-[#FAF8F3] sm:h-28 sm:w-56"
         />
       ))}
     </div>
@@ -20,9 +20,10 @@ function ClientMarqueeRow({ reverse = false }: { reverse?: boolean }) {
 
 export function ClientLogoMarquee() {
   return (
-    <div className="clients-marquee overflow-hidden bg-[#FAF8F3]">
+    <div className="clients-marquee overflow-hidden bg-[#FAF8F3] space-y-3">
       <ClientMarqueeRow />
       <ClientMarqueeRow reverse />
     </div>
   );
 }
+
