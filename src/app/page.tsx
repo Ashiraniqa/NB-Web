@@ -137,10 +137,10 @@ export default function Home() {
           </div>
 
           {/* Right: image */}
-          <div className="relative min-h-[56vh] lg:min-h-full bg-[#0F2342]">
+          <div className="relative min-h-[60vh] sm:min-h-[65vh] lg:min-h-full bg-[#0F2342]">
             <Image
-              src="/images/printing-hero.jpg"
-              alt="Professional printing services by Noman Brothers"
+              src="/images/home-hero.jpg"
+              alt="Noman Brothers printing and branding showcase"
               fill
               priority
               fetchPriority="high"
